@@ -1,59 +1,69 @@
 {
   "seen": {
+    "fa4f94b229fd": {
+      "url": "https://store.steampowered.com/news/app/1295660/view/672886805331184405",
+      "slug": "civilization-vii",
+      "ts": "2026-11-30T20:51:13.344961+00:00"
+    },
+    "b5789971967a": {
+      "url": "https://store.steampowered.com/news/app/1422450/view/680768104678034212",
+      "slug": "deadlock",
+      "ts": "2026-11-30T20:51:13.344973+00:00"
+    },
+    "5a2efeb9085c": {
+      "url": "https://store.steampowered.com/news/app/1868140/view/712293302073821031",
+      "slug": "dave-the-diver",
+      "ts": "2026-11-30T20:51:13.344976+00:00"
+    },
     "5f3f2c158fd1": {
       "url": "https://store.steampowered.com/news/app/1422450/view/680768104678033485",
       "slug": "deadlock",
-      "ts": "2026-11-30T06:23:12.041914+00:00"
+      "ts": "2026-11-30T20:51:13.344977+00:00"
     },
     "080540bed1fc": {
       "url": "https://store.steampowered.com/news/app/227300/view/711167402164880997",
       "slug": "euro-truck-simulator-2",
-      "ts": "2026-11-30T06:23:12.041933+00:00"
+      "ts": "2026-11-30T20:51:13.344979+00:00"
     },
     "08f57a807244": {
       "url": "https://store.steampowered.com/news/app/227300/view/711167402164881013",
       "slug": "euro-truck-simulator-2",
-      "ts": "2026-11-30T06:23:12.041936+00:00"
+      "ts": "2026-11-30T20:51:13.344981+00:00"
     },
     "a9c8611164f6": {
       "url": "https://store.steampowered.com/news/app/1422450/view/680768104678033231",
       "slug": "deadlock",
-      "ts": "2026-11-30T06:23:12.041938+00:00"
-    },
-    "439579571eac": {
-      "url": "https://store.steampowered.com/news/app/236390/view/711167402164880862",
-      "slug": "war-thunder",
-      "ts": "2026-11-30T06:23:12.041939+00:00"
-    },
-    "0e161a6cafbd": {
-      "url": "https://store.steampowered.com/news/app/236390/view/711167402164880864",
-      "slug": "war-thunder",
-      "ts": "2026-11-30T06:23:12.041941+00:00"
-    },
-    "364eebe65a3c": {
-      "url": "https://store.steampowered.com/news/app/1973530/view/667257305800115809",
-      "slug": "limbus-company",
-      "ts": "2026-11-30T06:23:12.041943+00:00"
+      "ts": "2026-11-30T20:51:13.344983+00:00"
     },
     "3f1c7aab9ff4": {
       "url": "https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-pre-season",
       "slug": "ea-sports-fc-26",
-      "ts": "2026-11-30T06:23:12.041946+00:00"
+      "ts": "2026-11-30T20:51:13.344985+00:00"
     },
     "95cc965af55e": {
       "url": "https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-season-10",
       "slug": "ea-sports-fc-26",
-      "ts": "2026-11-30T06:23:12.041948+00:00"
+      "ts": "2026-11-30T20:51:13.344987+00:00"
     },
     "6c57154b53d1": {
       "url": "https://www.footballmanager.com/news/flying-high-football-manager-and-brighton-extend-partnership-new-season",
       "slug": "football-manager-26",
-      "ts": "2026-11-30T06:23:12.041950+00:00"
+      "ts": "2026-11-30T20:51:13.344989+00:00"
     },
     "35067046de1a": {
       "url": "https://www.footballmanager.com/news/fm26-international-management-update-now-live",
       "slug": "football-manager-26",
-      "ts": "2026-11-30T06:23:12.041952+00:00"
+      "ts": "2026-11-30T20:51:13.344990+00:00"
+    },
+    "6151ec695e73": {
+      "url": "https://store.steampowered.com/news/app/632360/view/680768104678034190",
+      "slug": "risk-of-rain-2",
+      "ts": "2026-11-30T20:51:13.344992+00:00"
+    },
+    "75d3530a1ac9": {
+      "url": "https://store.steampowered.com/news/app/892970/view/694278903563291153",
+      "slug": "valheim",
+      "ts": "2026-11-30T20:51:13.344994+00:00"
     }
   }
 }
