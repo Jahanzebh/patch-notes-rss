@@ -1,69 +1,119 @@
 {
   "seen": {
+    "03895b37dea5": {
+      "url": "https://store.steampowered.com/news/app/553850/view/708915602349099861",
+      "slug": "helldivers-2",
+      "ts": "2026-12-01T14:27:00.587390+00:00"
+    },
     "fa4f94b229fd": {
       "url": "https://store.steampowered.com/news/app/1295660/view/672886805331184405",
       "slug": "civilization-vii",
-      "ts": "2026-11-30T20:51:13.344961+00:00"
+      "ts": "2026-12-01T14:27:00.587413+00:00"
+    },
+    "fe5b3a38dbab": {
+      "url": "https://store.steampowered.com/news/app/236390/view/711167402164882215",
+      "slug": "war-thunder",
+      "ts": "2026-12-01T14:27:00.587416+00:00"
+    },
+    "0520a89a5325": {
+      "url": "https://store.steampowered.com/news/app/236390/view/711167402164881308",
+      "slug": "war-thunder",
+      "ts": "2026-12-01T14:27:00.587419+00:00"
+    },
+    "2b15df438bef": {
+      "url": "https://store.steampowered.com/news/app/1868140/view/712293302073822011",
+      "slug": "dave-the-diver",
+      "ts": "2026-12-01T14:27:00.587421+00:00"
+    },
+    "3cc3892b8901": {
+      "url": "https://store.steampowered.com/news/app/578080/view/719048701512779978",
+      "slug": "pubg-battlegrounds",
+      "ts": "2026-12-01T14:27:00.587423+00:00"
+    },
+    "2dbe9812e473": {
+      "url": "https://store.steampowered.com/news/app/578080/view/719048701512779976",
+      "slug": "pubg-battlegrounds",
+      "ts": "2026-12-01T14:27:00.587425+00:00"
+    },
+    "1bad787cc7f8": {
+      "url": "https://store.steampowered.com/news/app/578080/view/719048701512779974",
+      "slug": "pubg-battlegrounds",
+      "ts": "2026-12-01T14:27:00.587428+00:00"
+    },
+    "94804a53e466": {
+      "url": "https://store.steampowered.com/news/app/1973530/view/667257305800117189",
+      "slug": "limbus-company",
+      "ts": "2026-12-01T14:27:00.587430+00:00"
+    },
+    "7658c1a11fc9": {
+      "url": "https://store.steampowered.com/news/app/2868840/view/680768104678031993",
+      "slug": "slay-the-spire-2",
+      "ts": "2026-12-01T14:27:00.587433+00:00"
+    },
+    "cf48f0f1f142": {
+      "url": "https://store.steampowered.com/news/app/578080/view/719048701512780751",
+      "slug": "pubg-battlegrounds",
+      "ts": "2026-12-01T14:27:00.587435+00:00"
     },
     "b5789971967a": {
       "url": "https://store.steampowered.com/news/app/1422450/view/680768104678034212",
       "slug": "deadlock",
-      "ts": "2026-11-30T20:51:13.344973+00:00"
+      "ts": "2026-12-01T14:27:00.587437+00:00"
     },
     "5a2efeb9085c": {
       "url": "https://store.steampowered.com/news/app/1868140/view/712293302073821031",
       "slug": "dave-the-diver",
-      "ts": "2026-11-30T20:51:13.344976+00:00"
+      "ts": "2026-12-01T14:27:00.587439+00:00"
     },
     "5f3f2c158fd1": {
       "url": "https://store.steampowered.com/news/app/1422450/view/680768104678033485",
       "slug": "deadlock",
-      "ts": "2026-11-30T20:51:13.344977+00:00"
+      "ts": "2026-12-01T14:27:00.587441+00:00"
     },
     "080540bed1fc": {
       "url": "https://store.steampowered.com/news/app/227300/view/711167402164880997",
       "slug": "euro-truck-simulator-2",
-      "ts": "2026-11-30T20:51:13.344979+00:00"
+      "ts": "2026-12-01T14:27:00.587443+00:00"
     },
     "08f57a807244": {
       "url": "https://store.steampowered.com/news/app/227300/view/711167402164881013",
       "slug": "euro-truck-simulator-2",
-      "ts": "2026-11-30T20:51:13.344981+00:00"
-    },
-    "a9c8611164f6": {
-      "url": "https://store.steampowered.com/news/app/1422450/view/680768104678033231",
-      "slug": "deadlock",
-      "ts": "2026-11-30T20:51:13.344983+00:00"
+      "ts": "2026-12-01T14:27:00.587445+00:00"
     },
     "3f1c7aab9ff4": {
       "url": "https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-pre-season",
       "slug": "ea-sports-fc-26",
-      "ts": "2026-11-30T20:51:13.344985+00:00"
+      "ts": "2026-12-01T14:27:00.587447+00:00"
     },
     "95cc965af55e": {
       "url": "https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-season-10",
       "slug": "ea-sports-fc-26",
-      "ts": "2026-11-30T20:51:13.344987+00:00"
+      "ts": "2026-12-01T14:27:00.587449+00:00"
     },
     "6c57154b53d1": {
       "url": "https://www.footballmanager.com/news/flying-high-football-manager-and-brighton-extend-partnership-new-season",
       "slug": "football-manager-26",
-      "ts": "2026-11-30T20:51:13.344989+00:00"
+      "ts": "2026-12-01T14:27:00.587452+00:00"
     },
     "35067046de1a": {
       "url": "https://www.footballmanager.com/news/fm26-international-management-update-now-live",
       "slug": "football-manager-26",
-      "ts": "2026-11-30T20:51:13.344990+00:00"
+      "ts": "2026-12-01T14:27:00.587454+00:00"
+    },
+    "967a16de82ba": {
+      "url": "https://store.steampowered.com/news/app/1062090/view/669509105613802254",
+      "slug": "timberborn",
+      "ts": "2026-12-01T14:27:00.587456+00:00"
     },
     "6151ec695e73": {
       "url": "https://store.steampowered.com/news/app/632360/view/680768104678034190",
       "slug": "risk-of-rain-2",
-      "ts": "2026-11-30T20:51:13.344992+00:00"
+      "ts": "2026-12-01T14:27:00.587457+00:00"
     },
     "75d3530a1ac9": {
       "url": "https://store.steampowered.com/news/app/892970/view/694278903563291153",
       "slug": "valheim",
-      "ts": "2026-11-30T20:51:13.344994+00:00"
+      "ts": "2026-12-01T14:27:00.587460+00:00"
     }
   }
 }
