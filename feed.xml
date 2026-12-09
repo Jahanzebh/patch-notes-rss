@@ -4,8 +4,16 @@
     <title>Jay Respawns — Patch Notes (Official Sources Only)</title>
     <link>https://jayrespawns.com</link>
     <description>Official patch notes from developer and publisher sources. No press outlets. Updated daily.</description>
-    <lastBuildDate>Wed, 09 Dec 2026 01:40:22 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 23:06:44 +0000</lastBuildDate>
     <atom:link href="https://jahanzebh.github.io/patch-notes-rss/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Apex Legends: Latest Update - 12/09/2026</title>
+      <link>https://store.steampowered.com/news/app/1172470/view/708916870625886401</link>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/1172470/view/708916870625886401</guid>
+      <pubDate>Wed, 09 Dec 2026 21:08:35 +0000</pubDate>
+      <category>Apex Legends</category>
+      <description>&lt;p class="bb_paragraph"&gt;🛠️ADJUSTED:&lt;br /&gt;&lt;b&gt;C.A.R. SMG&lt;/b&gt;&lt;br /&gt;&lt;i&gt;Dev Note: The C.A.R. has been dominating the Cipher close-quarters meta. These changes increase its TTK slightly, reduce its damage output in extended firefights &amp; 1 v 2+ scenarios, and make it less reliable in hipfire (at &gt;10m ranges) to offset its longer-range stability.&lt;/i&gt;&lt;/p&gt;&lt;ul class="bb_ul"&gt;&lt;li&gt;&lt;p class="bb_paragraph"&gt;Decreased damage to 13 (was 14)&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p class="bb_paragraph"&gt;Slightly increased reload times&lt;/p&gt;&lt;/l</description>
+    </item>
     <item>
       <title>Invasion of the Automatons in HELLDIVERS™ 2’s Wings of Annihilation Major Update</title>
       <link>https://store.steampowered.com/news/app/553850/view/708916237065783406</link>
@@ -53,6 +61,54 @@
       <pubDate>Mon, 07 Dec 2026 23:52:43 +0000</pubDate>
       <category>Dota 2</category>
       <description>&lt;p class="bb_paragraph"&gt;Over the past few days we've made various bug fixes and improvements:&lt;/p&gt;&lt;br /&gt;&lt;b&gt;Midway of Madness&lt;/b&gt;&lt;br /&gt;&lt;ul class="bb_ul"&gt;&lt;li&gt; Games now award Seeing Stones for playing and half a candyworks reroll if Cogliacci is defeated&lt;br /&gt;&lt;/li&gt;&lt;li&gt; Cogs earned now scale by 10% for each difficulty level above Difficulty 1&lt;br /&gt;&lt;/li&gt;&lt;li&gt; Cooldowns are now refreshed after boss rounds&lt;br /&gt;&lt;/li&gt;&lt;li&gt; Fixed the achievement related to dealing 1,000,000 damage in a run and defeating Co</description>
+    </item>
+    <item>
+      <title>Team Fortress 2 Update Released</title>
+      <link>https://store.steampowered.com/news/app/440/view/671762173709516913</link>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/440/view/671762173709516913</guid>
+      <pubDate>Wed, 09 Dec 2026 22:18:28 +0000</pubDate>
+      <category>Team Fortress 2</category>
+      <description>An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:&lt;br /&gt;&lt;ul class="bb_ul"&gt;&lt;li&gt; Fixed PDA and Sapper Festivizer models not drawing in the loadout screen (community fix from Piogre)&lt;br /&gt;&lt;/li&gt;&lt;li&gt; Fixed not being able to throw a Festivized Flying Guillotine&lt;br /&gt;&lt;/li&gt;&lt;li&gt; Fixed missing Pyro sounds for Taunt: No Sweat!&lt;br /&gt;&lt;/li&gt;&lt;li&gt; Fixed sound timing issue for Heavy's Taunt: No Sweat!&lt;br /&gt;&lt;/li&gt;&lt;li&gt;</description>
+    </item>
+    <item>
+      <title>V3.5.0 Stable</title>
+      <link>https://store.steampowered.com/news/app/251570/view/715672270074282079</link>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/251570/view/715672270074282079</guid>
+      <pubDate>Wed, 09 Dec 2026 18:04:04 +0000</pubDate>
+      <category>7 Days to Die</category>
+      <description>&lt;div class="bb_h3"&gt;&lt;img src="https://clan.fastly.steamstatic.com/images/5383109/cda51e02d43b86ca636ff0e1f5020fa1c7dfde68.jpg" /&gt;&lt;/div&gt;&lt;div class="bb_h3"&gt;Hello Survivors!&lt;/div&gt;&lt;p class="bb_paragraph"&gt;V3.5.0 addresses the missing Twitch Drops rewards and fixes a long list of bugs, including the ability to consume items directly from your campfire inventory. Read below for a list of what’s been updated, and please continue to share your feedback with us so we can address top issues!&lt;/p&gt;&lt;p class="bb</description>
+    </item>
+    <item>
+      <title>Warframe: Tau - Free Update Available Now</title>
+      <link>https://store.steampowered.com/news/app/230410/view/689775938650505402</link>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/230410/view/689775938650505402</guid>
+      <pubDate>Wed, 09 Dec 2026 16:36:48 +0000</pubDate>
+      <category>Warframe</category>
+      <description>Join us for the start of a brand-new, evolving star system with our most ambitious update yet. Warframe: Tau is your introduction to the next era of Warframe.&lt;br /&gt;&lt;br /&gt;&lt;hr /&gt;&lt;br /&gt;&lt;div class="bb_h2"&gt;AWAKEN TO A NEW SYSTEM&lt;/div&gt;&lt;br /&gt;&lt;img src="https://clan.fastly.steamstatic.com/images/4437469/415dd87938661283452ade53aea8dd768ca2faa4.jpg" /&gt;&lt;br /&gt;Uncharted planets, moons and other celestial bodies orbit Tau's twin suns and comprise Warframe's next Star Chart. With ambitious updates planned for </description>
+    </item>
+    <item>
+      <title>Submarines in War Thunder!</title>
+      <link>https://store.steampowered.com/news/app/236390/view/681895297100546053</link>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/236390/view/681895297100546053</guid>
+      <pubDate>Wed, 09 Dec 2026 15:05:07 +0000</pubDate>
+      <category>War Thunder</category>
+      <description>&lt;p class="bb_paragraph"&gt;In the Spectre 35 update, a new type of vehicle is coming to the game: Submarines!&lt;/p&gt;&lt;p class="bb_paragraph"&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;Submarines are not just another line of vessels. They bring a different rhythm, different tactics, and an entirely different combat experience. While on the surface, naval batteries unleash their salvos, battleships burn amidst thick, acrid smoke, and anti-aircraft guns rattle rhythmically, deep in the ocean’s twilight, submarine hydrop</description>
+    </item>
+    <item>
+      <title>Update 2.61.0.67</title>
+      <link>https://store.steampowered.com/news/app/236390/view/681895297100546065</link>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/236390/view/681895297100546065</guid>
+      <pubDate>Wed, 09 Dec 2026 12:23:40 +0000</pubDate>
+      <category>War Thunder</category>
+      <description>&lt;p class="bb_paragraph"&gt;&lt;img src="https://clan.fastly.steamstatic.com/images/4649813/ff23da90e8094ab34ab3ca24d3b16e7b7f1776e3.jpg" /&gt;&lt;/p&gt;&lt;div class="bb_h3"&gt;&lt;b&gt;Economy and Research&lt;/b&gt;&lt;/div&gt;&lt;ul class="bb_ul"&gt;&lt;li&gt;&lt;p class="bb_paragraph"&gt;The&lt;b&gt; P1Y1 mod. 11&lt;/b&gt; has been grouped with the &lt;b&gt;Firefly F.Mk.I&lt;/b&gt;.&lt;/p&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p class="bb_paragraph"&gt;&lt;/p&gt;&lt;div class="bb_h3"&gt;&lt;b&gt;Controls&lt;/b&gt;&lt;/div&gt;&lt;ul class="bb_ul"&gt;&lt;li&gt;&lt;p class="bb_paragraph"&gt;Actions bound to long, double and single presses of the same key </description>
+    </item>
+    <item>
+      <title>Studio Gold Update - Where We Stand on AI</title>
+      <link>https://store.steampowered.com/news/app/394360/view/719049969795858607</link>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/394360/view/719049969795858607</guid>
+      <pubDate>Wed, 09 Dec 2026 09:20:20 +0000</pubDate>
+      <category>Hearts of Iron IV</category>
+      <description>Generals!&lt;br /&gt;&lt;br /&gt;For starters we use these AI tools to improve the quality of the game and be able to provide more game health support in the years to come. We do not let Claude (or any other model for that matter) design our game or content.&lt;br /&gt;&lt;br /&gt;To give some context, I started experimenting with AI about two years ago, initially using ChatGPT to bounce around ideas and do some surface-level research. More often than not, I was disappointed with the results.&lt;br /&gt;Around the time I joi</description>
     </item>
     <item>
       <title>Team Fortress 2 Update Released</title>
@@ -127,18 +183,10 @@
       <description>※ (12/8 14:05) Page 1 - A notice item has been added regarding temporary closing of the Schemacraft due to maintenance.&lt;br /&gt;&lt;br /&gt;&lt;img src="https://clan.fastly.steamstatic.com/images/43587230/75b0c32cabbcfc6a513cf9d77ea7dae8dc8f33b2.png" /&gt;&lt;br /&gt;&lt;img src="https://clan.fastly.steamstatic.com/images/43587230/9848d1bf74a68e3f8cacfe78b4e01d9eeca405f5.png" /&gt;&lt;br /&gt;&lt;img src="https://clan.fastly.steamstatic.com/images/43587230/c134e9ac0caaa15fcf56422f5581b2c387981b71.png" /&gt;&lt;br /&gt;&lt;img src="https://cla</description>
     </item>
     <item>
-      <title>PGC 2026: Survival Stage Day 5 is LIVE!</title>
-      <link>https://store.steampowered.com/news/app/578080/view/719049336226318132</link>
-      <guid isPermaLink="true">https://store.steampowered.com/news/app/578080/view/719049336226318132</guid>
-      <pubDate>Sun, 06 Dec 2026 10:09:16 +0000</pubDate>
-      <category>PUBG: BATTLEGROUNDS</category>
-      <description>&lt;p class="bb_paragraph"&gt;Make PGC 2026 even more special in PUBG: BATTLEGROUNDS!&lt;/p&gt;&lt;p class="bb_paragraph"&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;As the world's top teams prepare to compete for the title at &lt;b&gt;PUBG Global Championship 2026 (PGC 2026)&lt;/b&gt;, &lt;b&gt;PUBG Fantasy&lt;/b&gt;, first introduced at PNC 2026, is back! Build your own dream roster and compete with players around the world for the top spot.&lt;/p&gt;&lt;p class="bb_paragraph"&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;Check out what's new for PGC 2026!&lt;/p&gt;&lt;p class="bb_p</description>
-    </item>
-    <item>
       <title>News ArticleAugust 28, 2026Football Ultimate Team™ 26 - Pre-Season</title>
       <link>https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-pre-season</link>
       <guid isPermaLink="true">https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-pre-season</guid>
-      <pubDate>Wed, 09 Dec 2026 01:40:22 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 23:06:44 +0000</pubDate>
       <category>EA SPORTS FC 26</category>
       <description></description>
     </item>
@@ -146,7 +194,7 @@
       <title>News ArticleAugust 13, 2026Football Ultimate Team™ 26 - World Tour Season 10: Pre-Season</title>
       <link>https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-season-10</link>
       <guid isPermaLink="true">https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-season-10</guid>
-      <pubDate>Wed, 09 Dec 2026 01:40:22 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 23:06:44 +0000</pubDate>
       <category>EA SPORTS FC 26</category>
       <description></description>
     </item>
@@ -154,7 +202,7 @@
       <title>Flying High: Football Manager and Brighton extend partnership for the new season</title>
       <link>https://www.footballmanager.com/news/flying-high-football-manager-and-brighton-extend-partnership-new-season</link>
       <guid isPermaLink="true">https://www.footballmanager.com/news/flying-high-football-manager-and-brighton-extend-partnership-new-season</guid>
-      <pubDate>Wed, 09 Dec 2026 01:40:22 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 23:06:44 +0000</pubDate>
       <category>Football Manager 26</category>
       <description></description>
     </item>
@@ -162,9 +210,17 @@
       <title>FM26 International Management Update Now Live</title>
       <link>https://www.footballmanager.com/news/fm26-international-management-update-now-live</link>
       <guid isPermaLink="true">https://www.footballmanager.com/news/fm26-international-management-update-now-live</guid>
-      <pubDate>Wed, 09 Dec 2026 01:40:22 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 23:06:44 +0000</pubDate>
       <category>Football Manager 26</category>
       <description></description>
+    </item>
+    <item>
+      <title>This Month in Sea of Thieves: December 2026</title>
+      <link>https://store.steampowered.com/news/app/1172620/view/668384473988989002</link>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/1172620/view/668384473988989002</guid>
+      <pubDate>Wed, 09 Dec 2026 13:00:21 +0000</pubDate>
+      <category>Sea of Thieves</category>
+      <description>&lt;p class="bb_paragraph"&gt;And so we arrive at the final month of the year. You might expect us to be in the process of winding down for the holidays, but nothing could be further from the truth – December is set to be one of our busiest months, with a non-stop schedule of Live Events, rewards and festive treats to dive into. So! Grab your calendar and let’s get into it…&lt;/p&gt;&lt;p class="bb_paragraph"&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;&lt;b&gt;Last Ship Standing: Sloops&lt;/b&gt; – &lt;i&gt;Tuesday, December 1st – Tuesday, De</description>
     </item>
     <item>
       <title>Build Your Legacy: The New Hall of Monuments Has Arrived</title>
