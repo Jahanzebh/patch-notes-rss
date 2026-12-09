@@ -1,64 +1,119 @@
 {
   "seen": {
+    "db7171a986ef": {
+      "url": "https://store.steampowered.com/news/app/553850/view/708916237065783406",
+      "slug": "helldivers-2",
+      "ts": "2026-12-09T01:40:22.903520+00:00"
+    },
+    "562ed4ab3a68": {
+      "url": "https://store.steampowered.com/news/app/39210/view/710042136972627309",
+      "slug": "final-fantasy-xiv",
+      "ts": "2026-12-09T01:40:22.903538+00:00"
+    },
+    "1398f19dd812": {
+      "url": "https://store.steampowered.com/news/app/553850/view/708915602349098093",
+      "slug": "helldivers-2",
+      "ts": "2026-12-09T01:40:22.903542+00:00"
+    },
     "ef03568e9d2e": {
       "url": "https://store.steampowered.com/news/app/2074920/view/714545736599997684",
       "slug": "the-first-descendant",
-      "ts": "2026-12-08T09:56:38.608968+00:00"
+      "ts": "2026-12-09T01:40:22.903544+00:00"
     },
     "903d20897335": {
       "url": "https://blog.playstation.com/2026/12/07/playstation-portal-update-brings-cloud-streaming-for-child-accounts-redesigned-quick-menu-more/",
       "slug": "ps5-system-software",
-      "ts": "2026-12-08T09:56:38.608987+00:00"
+      "ts": "2026-12-09T01:40:22.903547+00:00"
     },
     "40c4f75b1005": {
       "url": "https://store.steampowered.com/news/app/570/view/689775938650507805",
       "slug": "dota-2",
-      "ts": "2026-12-08T09:56:38.608991+00:00"
+      "ts": "2026-12-09T01:40:22.903549+00:00"
+    },
+    "8083850e5f78": {
+      "url": "https://store.steampowered.com/news/app/440/view/671762173709516805",
+      "slug": "team-fortress-2",
+      "ts": "2026-12-09T01:40:22.903552+00:00"
+    },
+    "d3717df5b350": {
+      "url": "https://store.steampowered.com/news/app/440/view/717923436320525619",
+      "slug": "team-fortress-2",
+      "ts": "2026-12-09T01:40:22.903555+00:00"
+    },
+    "57a3e331d6a6": {
+      "url": "https://store.steampowered.com/news/app/251570/view/689775938650508619",
+      "slug": "7-days-to-die",
+      "ts": "2026-12-09T01:40:22.903558+00:00"
+    },
+    "663991536adc": {
+      "url": "https://store.steampowered.com/news/app/381210/view/692027738464192952",
+      "slug": "dead-by-daylight",
+      "ts": "2026-12-09T01:40:22.903561+00:00"
+    },
+    "139e63b79a77": {
+      "url": "https://store.steampowered.com/news/app/236390/view/711168574076486338",
+      "slug": "war-thunder",
+      "ts": "2026-12-09T01:40:22.903563+00:00"
+    },
+    "bfa484a286da": {
+      "url": "https://store.steampowered.com/news/app/1091500/view/671761540138929447",
+      "slug": "cyberpunk-2077",
+      "ts": "2026-12-09T01:40:22.903566+00:00"
     },
     "c13e2a51a1c9": {
       "url": "https://store.steampowered.com/news/app/236390/view/711168036880517122",
       "slug": "war-thunder",
-      "ts": "2026-12-08T09:56:38.608995+00:00"
+      "ts": "2026-12-09T01:40:22.903568+00:00"
     },
     "8fba61c08245": {
       "url": "https://store.steampowered.com/news/app/236390/view/711168036880517124",
       "slug": "war-thunder",
-      "ts": "2026-12-08T09:56:38.608998+00:00"
+      "ts": "2026-12-09T01:40:22.903570+00:00"
     },
     "bd10fb6cd1e8": {
       "url": "https://store.steampowered.com/news/app/1973530/view/667257940512606344",
       "slug": "limbus-company",
-      "ts": "2026-12-08T09:56:38.609001+00:00"
+      "ts": "2026-12-09T01:40:22.903573+00:00"
     },
     "ac545a42d3e7": {
       "url": "https://store.steampowered.com/news/app/578080/view/719049336226318132",
       "slug": "pubg-battlegrounds",
-      "ts": "2026-12-08T09:56:38.609004+00:00"
+      "ts": "2026-12-09T01:40:22.903575+00:00"
     },
     "3f1c7aab9ff4": {
       "url": "https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-pre-season",
       "slug": "ea-sports-fc-26",
-      "ts": "2026-12-08T09:56:38.609007+00:00"
+      "ts": "2026-12-09T01:40:22.903578+00:00"
     },
     "95cc965af55e": {
       "url": "https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-season-10",
       "slug": "ea-sports-fc-26",
-      "ts": "2026-12-08T09:56:38.609011+00:00"
+      "ts": "2026-12-09T01:40:22.903580+00:00"
     },
     "6c57154b53d1": {
       "url": "https://www.footballmanager.com/news/flying-high-football-manager-and-brighton-extend-partnership-new-season",
       "slug": "football-manager-26",
-      "ts": "2026-12-08T09:56:38.609014+00:00"
+      "ts": "2026-12-09T01:40:22.903582+00:00"
     },
     "35067046de1a": {
       "url": "https://www.footballmanager.com/news/fm26-international-management-update-now-live",
       "slug": "football-manager-26",
-      "ts": "2026-12-08T09:56:38.609017+00:00"
+      "ts": "2026-12-09T01:40:22.903585+00:00"
+    },
+    "1ee5a648d29e": {
+      "url": "https://store.steampowered.com/news/app/1284210/view/696531338090514522",
+      "slug": "guild-wars-2",
+      "ts": "2026-12-09T01:40:22.903587+00:00"
+    },
+    "8b7682cc265b": {
+      "url": "https://store.steampowered.com/news/app/739630/view/719049336226317374",
+      "slug": "phasmophobia",
+      "ts": "2026-12-09T01:40:22.903590+00:00"
     },
     "98d2e7ceae7f": {
       "url": "https://store.steampowered.com/news/app/2909580/view/684146439115244285",
       "slug": "viractal",
-      "ts": "2026-12-08T09:56:38.609020+00:00"
+      "ts": "2026-12-09T01:40:22.903593+00:00"
     }
   }
 }
