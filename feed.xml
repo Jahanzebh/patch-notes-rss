@@ -4,8 +4,32 @@
     <title>Jay Respawns — Patch Notes (Official Sources Only)</title>
     <link>https://jayrespawns.com</link>
     <description>Official patch notes from developer and publisher sources. No press outlets. Updated daily.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 03:30:04 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:40:34 +0000</lastBuildDate>
     <atom:link href="https://jahanzebh.github.io/patch-notes-rss/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Anti-Cheat Enforcement Update - 12/16/2026</title>
+      <link>https://store.steampowered.com/news/app/1172470/view/675140507765047876</link>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/1172470/view/675140507765047876</guid>
+      <pubDate>Wed, 16 Dec 2026 18:08:31 +0000</pubDate>
+      <category>Apex Legends</category>
+      <description>&lt;p class="bb_paragraph"&gt;&lt;img src="https://clan.fastly.steamstatic.com/images/38098458/e3c6a7f3592c3df272692b74fa1502e4c15a57bf.png" /&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;We are continuing to expand our anti-cheat efforts across all platforms, with a particular focus on addressing unauthorized controller hardware and software that provide unfair gameplay advantages.&lt;/p&gt;&lt;div class="bb_h1"&gt;&lt;b&gt;Controller Cheating Enforcement&lt;/b&gt;&lt;/div&gt;&lt;p class="bb_paragraph"&gt;New detection tools have strengthened enforcement </description>
+    </item>
+    <item>
+      <title>Hotfix 12.7.1</title>
+      <link>https://store.steampowered.com/news/app/2073850/view/684147707010351330</link>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/2073850/view/684147707010351330</guid>
+      <pubDate>Wed, 16 Dec 2026 08:59:21 +0000</pubDate>
+      <category>THE FINALS</category>
+      <description>&lt;p class="bb_paragraph"&gt;&lt;img src="https://clan.fastly.steamstatic.com/images/42849803/5c60886e037b309d98d4cbc9c2b368522a3ba3b9.png" /&gt;Hey Contestants,&lt;/p&gt;&lt;p class="bb_paragraph"&gt;We have deployed a Hotfix to fix some issues introduced in Update 12.7. &lt;br /&gt;Thanks for your reports, &lt;i&gt;see you in the Arena!&lt;/i&gt;&lt;/p&gt;&lt;hr /&gt;&lt;div class="bb_h2"&gt;&lt;b&gt;GAME UPDATE &lt;/b&gt;| CONTENT &amp; BUG FIXES&lt;/div&gt;&lt;p class="bb_paragraph"&gt;&lt;b&gt;PERFORMANCE&lt;/b&gt;&lt;/p&gt;&lt;ul class="bb_ul"&gt;&lt;li&gt;&lt;p class="bb_paragraph"&gt;Fixed issues causing cli</description>
+    </item>
+    <item>
+      <title>Apex Legends: Latest Update 12/15/2026</title>
+      <link>https://store.steampowered.com/news/app/1172470/view/675140507765047307</link>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/1172470/view/675140507765047307</guid>
+      <pubDate>Wed, 16 Dec 2026 04:42:46 +0000</pubDate>
+      <category>Apex Legends</category>
+      <description>&lt;p class="bb_paragraph"&gt;✅FIXED: &lt;br /&gt;- Fixed an issue that caused Ranked matchmaking to be temporarily unavailable. &lt;br /&gt;- Fixed an issue that blocked players in the New User flow from entering matches.&lt;br /&gt;- Resolved an issue resulting in players receiving an abandonment penalty at the end of certain Winter Express matches. &lt;br /&gt;- Fixed an issue causing players’ shop tabs to appear empty.&lt;/p&gt;&lt;p class="bb_paragraph"&gt;🛠️ADJUSTED: &lt;br /&gt;- Made adjustments to Winter Express’ matchmaking to short</description>
+    </item>
     <item>
       <title>Patch 1.4.12 Schedule for December 16 (Wed)</title>
       <link>https://store.steampowered.com/news/app/2074920/view/713420470262696120</link>
@@ -39,20 +63,28 @@
       <description>&lt;p class="bb_paragraph"&gt;We saw a lot of discourse around the recent nerfs to the Nemesis and C.A.R. and wanted to provide more insight into why our teams decided these changes were necessary.&lt;/p&gt;&lt;p class="bb_paragraph"&gt;&lt;img src="https://clan.fastly.steamstatic.com/images/38098458/e6c03cae089a8ac65fba27960e6d2b3cb9a0b561.jpg" /&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;As you can see, the popularity of the Nemesis and C.A.R. eclipsed the usage of the next most popular weapon. Prior to the changes, the Nemesis/</description>
     </item>
     <item>
+      <title>HOI IV Patch 1.20.2.1</title>
+      <link>https://store.steampowered.com/news/app/394360/view/719049969795862563</link>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/394360/view/719049969795862563</guid>
+      <pubDate>Wed, 16 Dec 2026 14:05:59 +0000</pubDate>
+      <category>Hearts of Iron IV</category>
+      <description>Generals!&lt;br /&gt;&lt;br /&gt;We discovered some multiplayer issues and wanted to fix them before we go off on holiday. That is all, see you in 2027!&lt;br /&gt;&lt;br /&gt;&lt;br /&gt;&lt;b&gt;&lt;i&gt;/Batya&lt;/i&gt;&lt;/b&gt;&lt;br /&gt;&lt;br /&gt;&lt;div class="bb_h2"&gt;&lt;u&gt;&lt;b&gt;Patch Notes&lt;/b&gt;&lt;/u&gt;&lt;/div&gt;&lt;div class="bb_h3"&gt;&lt;b&gt;Multiplayer&lt;/b&gt;&lt;/div&gt;&lt;ul class="bb_ul"&gt;&lt;li&gt; Fixed a bug where legit clients would get kicked from MP games on accident&lt;br /&gt;&lt;/li&gt;&lt;li&gt; Fixed a bug where non-host clients can't lower subject autonomy or reinstate a government in exile&lt;/li&gt;&lt;</description>
+    </item>
+    <item>
+      <title>Meet the “Spectre 35” Major Update!</title>
+      <link>https://store.steampowered.com/news/app/236390/view/681895385810077196</link>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/236390/view/681895385810077196</guid>
+      <pubDate>Wed, 16 Dec 2026 09:22:40 +0000</pubDate>
+      <category>War Thunder</category>
+      <description>&lt;p class="bb_paragraph"&gt;&lt;img src="https://clan.fastly.steamstatic.com/images/4649813/5528c23da769df6c30e038cca0d36744d160500f.jpg" /&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;Spectre 35 introduces the F-35 Lightning II jet for all nations aside from the USSR and China, who get the Su-35S and J-35 respectively! These modern jets feature excellent flight performance and advanced air-to-air weaponry, while the F-35 and J-35 feature stealth capabilities, making them supreme contenders in top-tier jet battles. For</description>
+    </item>
+    <item>
       <title>Team Fortress 2 Update Released</title>
       <link>https://store.steampowered.com/news/app/440/view/672888707941925016</link>
       <guid isPermaLink="true">https://store.steampowered.com/news/app/440/view/672888707941925016</guid>
       <pubDate>Wed, 16 Dec 2026 01:40:15 +0000</pubDate>
       <category>Team Fortress 2</category>
       <description>An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:&lt;br /&gt;&lt;ul class="bb_ul"&gt;&lt;li&gt;Security and stability improvements&lt;br /&gt;&lt;/li&gt;&lt;li&gt;Fixed Explosive Headshot working on invulnerable target (community fix from HyperionCoding)&lt;br /&gt;&lt;/li&gt;&lt;li&gt;Fixed missing BLU team normal map for Mr. Juice (community fix from Chickenman)&lt;br /&gt;&lt;/li&gt;&lt;li&gt;Fixed itemtest freezing the game when adding a cosmetic&lt;br /&gt;&lt;/li&gt;&lt;li&gt;Fix</description>
-    </item>
-    <item>
-      <title>Planned Technical Works on 16.12.2026</title>
-      <link>https://store.steampowered.com/news/app/236390/view/681895385810077643</link>
-      <guid isPermaLink="true">https://store.steampowered.com/news/app/236390/view/681895385810077643</guid>
-      <pubDate>Tue, 15 Dec 2026 18:23:56 +0000</pubDate>
-      <category>War Thunder</category>
-      <description>&lt;p class="bb_paragraph"&gt;&lt;img src="https://clan.fastly.steamstatic.com/images/4649813/3713377aa411b99ca159ca324acc4103a0e1cf01.png" /&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;&lt;/p&gt;&lt;div class="sharedFilePreviewYouTubeVideo"&gt;&lt;img class="sharedFilePreviewYouTubeVideo" src="https://steamcommunity.com/public/shared/images/responsive/youtube_16x9_placeholder.gif" /&gt;&lt;/div&gt;&lt;p class="bb_paragraph"&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;Hey everyone, on December 16th from 08:00 GMT, the War Thunder game servers may be unavailable </description>
     </item>
     <item>
       <title>Warframe: Tau Official Soundtrack</title>
@@ -122,7 +154,7 @@
       <title>News ArticleAugust 28, 2026Football Ultimate Team™ 26 - Pre-Season</title>
       <link>https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-pre-season</link>
       <guid isPermaLink="true">https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-pre-season</guid>
-      <pubDate>Wed, 16 Dec 2026 03:30:04 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 18:40:34 +0000</pubDate>
       <category>EA SPORTS FC 26</category>
       <description></description>
     </item>
@@ -130,7 +162,7 @@
       <title>News ArticleAugust 13, 2026Football Ultimate Team™ 26 - World Tour Season 10: Pre-Season</title>
       <link>https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-season-10</link>
       <guid isPermaLink="true">https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-season-10</guid>
-      <pubDate>Wed, 16 Dec 2026 03:30:04 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 18:40:34 +0000</pubDate>
       <category>EA SPORTS FC 26</category>
       <description></description>
     </item>
@@ -138,7 +170,7 @@
       <title>Flying High: Football Manager and Brighton extend partnership for the new season</title>
       <link>https://www.footballmanager.com/news/flying-high-football-manager-and-brighton-extend-partnership-new-season</link>
       <guid isPermaLink="true">https://www.footballmanager.com/news/flying-high-football-manager-and-brighton-extend-partnership-new-season</guid>
-      <pubDate>Wed, 16 Dec 2026 03:30:04 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 18:40:34 +0000</pubDate>
       <category>Football Manager 26</category>
       <description></description>
     </item>
@@ -146,9 +178,17 @@
       <title>FM26 International Management Update Now Live</title>
       <link>https://www.footballmanager.com/news/fm26-international-management-update-now-live</link>
       <guid isPermaLink="true">https://www.footballmanager.com/news/fm26-international-management-update-now-live</guid>
-      <pubDate>Wed, 16 Dec 2026 03:30:04 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 18:40:34 +0000</pubDate>
       <category>Football Manager 26</category>
       <description></description>
+    </item>
+    <item>
+      <title>ESO Director's 2026 End-of-Year Letter</title>
+      <link>https://store.steampowered.com/news/app/306130/view/676266407665598651</link>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/306130/view/676266407665598651</guid>
+      <pubDate>Wed, 16 Dec 2026 10:00:20 +0000</pubDate>
+      <category>Elder Scrolls Online</category>
+      <description>&lt;img src="https://esosslfiles-a.akamaihd.net/ape/uploads/2026/12/f74ba35e2828426db61edd045b528b8e.jpg" /&gt;                                                                                     &lt;br /&gt;&lt;i&gt;ZeniMax Online Studio's Co-Studio Head and Game Director Nick Giacomini shares his thoughts on ESO's 2026 and future.&lt;/i&gt;&lt;br /&gt; &lt;br /&gt;As another year in Tamriel comes to a close, I want to start by thanking everyone in the community who spent it with us. I've said it before: &lt;i&gt;ESO &lt;/i&gt;is nothing wit</description>
     </item>
     <item>
       <title>Update 1.21.2</title>
