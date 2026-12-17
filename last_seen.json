@@ -1,169 +1,189 @@
 {
   "seen": {
+    "fce6c899fe88": {
+      "url": "https://store.steampowered.com/news/app/2074920/view/234913738898014318",
+      "slug": "the-first-descendant",
+      "ts": "2026-12-17T14:53:17.292016+00:00"
+    },
+    "91069c5eb96e": {
+      "url": "https://store.steampowered.com/news/app/2073850/view/204514440888975476",
+      "slug": "the-finals",
+      "ts": "2026-12-17T14:53:17.292040+00:00"
+    },
+    "8a522ce9b302": {
+      "url": "https://store.steampowered.com/news/app/2074920/view/234913738898014284",
+      "slug": "the-first-descendant",
+      "ts": "2026-12-17T14:53:17.292043+00:00"
+    },
+    "a00b2e7fe79d": {
+      "url": "https://store.steampowered.com/news/app/2767030/view/204514440888975455",
+      "slug": "marvel-rivals",
+      "ts": "2026-12-17T14:53:17.292045+00:00"
+    },
     "2a815262339d": {
       "url": "https://store.steampowered.com/news/app/1172470/view/675140507765047876",
       "slug": "apex-legends",
-      "ts": "2026-12-17T04:45:50.743390+00:00"
+      "ts": "2026-12-17T14:53:17.292047+00:00"
     },
     "47ed91a80aaf": {
       "url": "https://store.steampowered.com/news/app/2073850/view/684147707010351330",
       "slug": "the-finals",
-      "ts": "2026-12-17T04:45:50.743413+00:00"
+      "ts": "2026-12-17T14:53:17.292049+00:00"
     },
     "5041d0b34a75": {
       "url": "https://store.steampowered.com/news/app/1172470/view/675140507765047307",
       "slug": "apex-legends",
-      "ts": "2026-12-17T04:45:50.743416+00:00"
+      "ts": "2026-12-17T14:53:17.292052+00:00"
     },
     "b85d6d729c4b": {
       "url": "https://store.steampowered.com/news/app/2074920/view/713420470262696120",
       "slug": "the-first-descendant",
-      "ts": "2026-12-17T04:45:50.743418+00:00"
+      "ts": "2026-12-17T14:53:17.292055+00:00"
     },
     "bd518bb77cd2": {
       "url": "https://store.steampowered.com/news/app/1623730/view/674013973523203753",
       "slug": "palworld",
-      "ts": "2026-12-17T04:45:50.743420+00:00"
+      "ts": "2026-12-17T14:53:17.292058+00:00"
     },
     "6a17420a3871": {
       "url": "https://store.steampowered.com/news/app/1172470/view/737064457493022649",
       "slug": "apex-legends",
-      "ts": "2026-12-17T04:45:50.743423+00:00"
+      "ts": "2026-12-17T14:53:17.292060+00:00"
     },
     "87928636a293": {
       "url": "https://store.steampowered.com/news/app/1172470/view/737064457493022634",
       "slug": "apex-legends",
-      "ts": "2026-12-17T04:45:50.743425+00:00"
+      "ts": "2026-12-17T14:53:17.292062+00:00"
+    },
+    "b73f348dfda0": {
+      "url": "https://store.steampowered.com/news/app/236390/view/767464395378786627",
+      "slug": "war-thunder",
+      "ts": "2026-12-17T14:53:17.292065+00:00"
+    },
+    "4c36906dc4cf": {
+      "url": "https://store.steampowered.com/news/app/1973530/view/370021728263340157",
+      "slug": "limbus-company",
+      "ts": "2026-12-17T14:53:17.292067+00:00"
     },
     "0dff7f3cc7af": {
       "url": "https://store.steampowered.com/news/app/1973530/view/370021728263340036",
       "slug": "limbus-company",
-      "ts": "2026-12-17T04:45:50.743427+00:00"
+      "ts": "2026-12-17T14:53:17.292069+00:00"
     },
     "44463651dd74": {
       "url": "https://store.steampowered.com/news/app/730/view/697658505892463122",
       "slug": "counter-strike-2",
-      "ts": "2026-12-17T04:45:50.743430+00:00"
+      "ts": "2026-12-17T14:53:17.292071+00:00"
     },
     "3a264834f7f3": {
       "url": "https://store.steampowered.com/news/app/730/view/687524885344290673",
       "slug": "counter-strike-2",
-      "ts": "2026-12-17T04:45:50.743432+00:00"
+      "ts": "2026-12-17T14:53:17.292074+00:00"
     },
     "49ae941b082b": {
       "url": "https://store.steampowered.com/news/app/394360/view/719049969795862563",
       "slug": "hearts-of-iron-iv",
-      "ts": "2026-12-17T04:45:50.743435+00:00"
+      "ts": "2026-12-17T14:53:17.292076+00:00"
     },
     "03779498d468": {
       "url": "https://store.steampowered.com/news/app/236390/view/681895385810077196",
       "slug": "war-thunder",
-      "ts": "2026-12-17T04:45:50.743437+00:00"
+      "ts": "2026-12-17T14:53:17.292078+00:00"
     },
     "12e0082273f1": {
       "url": "https://store.steampowered.com/news/app/440/view/672888707941925016",
       "slug": "team-fortress-2",
-      "ts": "2026-12-17T04:45:50.743439+00:00"
+      "ts": "2026-12-17T14:53:17.292080+00:00"
     },
     "b4cbb5646446": {
       "url": "https://store.steampowered.com/news/app/230410/view/715672383014307933",
       "slug": "warframe",
-      "ts": "2026-12-17T04:45:50.743441+00:00"
+      "ts": "2026-12-17T14:53:17.292082+00:00"
     },
     "c844bce46f06": {
       "url": "https://store.steampowered.com/news/app/236390/view/681895385810077641",
       "slug": "war-thunder",
-      "ts": "2026-12-17T04:45:50.743443+00:00"
+      "ts": "2026-12-17T14:53:17.292084+00:00"
     },
     "268e02e3c9f9": {
       "url": "https://store.steampowered.com/news/app/236390/view/681895385810077565",
       "slug": "war-thunder",
-      "ts": "2026-12-17T04:45:50.743445+00:00"
+      "ts": "2026-12-17T14:53:17.292086+00:00"
     },
     "2720e931386e": {
       "url": "https://store.steampowered.com/news/app/227300/view/681895385810077237",
       "slug": "euro-truck-simulator-2",
-      "ts": "2026-12-17T04:45:50.743447+00:00"
+      "ts": "2026-12-17T14:53:17.292088+00:00"
     },
     "fb52f6242bcb": {
       "url": "https://store.steampowered.com/news/app/236390/view/681895385810077187",
       "slug": "war-thunder",
-      "ts": "2026-12-17T04:45:50.743449+00:00"
-    },
-    "8726f067ad6f": {
-      "url": "https://store.steampowered.com/news/app/236390/view/681895385810077185",
-      "slug": "war-thunder",
-      "ts": "2026-12-17T04:45:50.743451+00:00"
-    },
-    "0841da826d6e": {
-      "url": "https://store.steampowered.com/news/app/221100/view/712294570355853252",
-      "slug": "dayz",
-      "ts": "2026-12-17T04:45:50.743453+00:00"
-    },
-    "34e063d4c6c0": {
-      "url": "https://store.steampowered.com/news/app/236390/view/681895385810077313",
-      "slug": "war-thunder",
-      "ts": "2026-12-17T04:45:50.743455+00:00"
-    },
-    "b08efc011b40": {
-      "url": "https://store.steampowered.com/news/app/1973530/view/690902472124794682",
-      "slug": "limbus-company",
-      "ts": "2026-12-17T04:45:50.743457+00:00"
+      "ts": "2026-12-17T14:53:17.292090+00:00"
     },
     "3f1c7aab9ff4": {
       "url": "https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-pre-season",
       "slug": "ea-sports-fc-26",
-      "ts": "2026-12-17T04:45:50.743459+00:00"
+      "ts": "2026-12-17T14:53:17.292091+00:00"
     },
     "95cc965af55e": {
       "url": "https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-season-10",
       "slug": "ea-sports-fc-26",
-      "ts": "2026-12-17T04:45:50.743461+00:00"
+      "ts": "2026-12-17T14:53:17.292093+00:00"
     },
     "6c57154b53d1": {
       "url": "https://www.footballmanager.com/news/flying-high-football-manager-and-brighton-extend-partnership-new-season",
       "slug": "football-manager-26",
-      "ts": "2026-12-17T04:45:50.743463+00:00"
+      "ts": "2026-12-17T14:53:17.292095+00:00"
     },
     "35067046de1a": {
       "url": "https://www.footballmanager.com/news/fm26-international-management-update-now-live",
       "slug": "football-manager-26",
-      "ts": "2026-12-17T04:45:50.743465+00:00"
+      "ts": "2026-12-17T14:53:17.292097+00:00"
+    },
+    "e8dbbed5148e": {
+      "url": "https://store.steampowered.com/news/app/1172620/view/719050604122472971",
+      "slug": "sea-of-thieves",
+      "ts": "2026-12-17T14:53:17.292099+00:00"
     },
     "384106837e5e": {
       "url": "https://store.steampowered.com/news/app/306130/view/676266407665599092",
       "slug": "elder-scrolls-online",
-      "ts": "2026-12-17T04:45:50.743467+00:00"
+      "ts": "2026-12-17T14:53:17.292102+00:00"
     },
     "02bc5ee1898b": {
       "url": "https://store.steampowered.com/news/app/306130/view/676266407665598651",
       "slug": "elder-scrolls-online",
-      "ts": "2026-12-17T04:45:50.743469+00:00"
+      "ts": "2026-12-17T14:53:17.292104+00:00"
     },
     "5200e3ea8343": {
       "url": "https://store.steampowered.com/news/app/1158310/view/562549970963531729",
       "slug": "crusader-kings-iii",
-      "ts": "2026-12-17T04:45:50.743471+00:00"
+      "ts": "2026-12-17T14:53:17.292105+00:00"
     },
-    "069b19e513c0": {
-      "url": "https://store.steampowered.com/news/app/1172620/view/668384473988990809",
-      "slug": "sea-of-thieves",
-      "ts": "2026-12-17T04:45:50.743473+00:00"
+    "b2ff23c243fb": {
+      "url": "https://store.steampowered.com/news/app/1604030/view/710043404876120307",
+      "slug": "v-rising",
+      "ts": "2026-12-17T14:53:17.292107+00:00"
+    },
+    "ed3567d5b675": {
+      "url": "https://store.steampowered.com/news/app/548430/view/392539724814745728",
+      "slug": "deep-rock-galactic",
+      "ts": "2026-12-17T14:53:17.292110+00:00"
     },
     "115a0b8592bb": {
       "url": "https://store.steampowered.com/news/app/526870/view/688650672310061611",
       "slug": "satisfactory",
-      "ts": "2026-12-17T04:45:50.743475+00:00"
+      "ts": "2026-12-17T14:53:17.292112+00:00"
     },
     "87a66e14356b": {
       "url": "https://store.steampowered.com/news/app/1794680/view/694278269818635021",
       "slug": "vampire-survivors",
-      "ts": "2026-12-17T04:45:50.743476+00:00"
+      "ts": "2026-12-17T14:53:17.292114+00:00"
     },
     "3b3a060e38e8": {
       "url": "https://store.steampowered.com/news/app/1794680/view/687524885344290675",
       "slug": "vampire-survivors",
-      "ts": "2026-12-17T04:45:50.743478+00:00"
+      "ts": "2026-12-17T14:53:17.292116+00:00"
     }
   }
 }
