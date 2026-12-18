@@ -4,8 +4,16 @@
     <title>Jay Respawns — Patch Notes (Official Sources Only)</title>
     <link>https://jayrespawns.com</link>
     <description>Official patch notes from developer and publisher sources. No press outlets. Updated daily.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 14:42:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 20:19:54 +0000</lastBuildDate>
     <atom:link href="https://jahanzebh.github.io/patch-notes-rss/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>This Month in Civ: December Update and News Recap</title>
+      <link>https://store.steampowered.com/news/app/1295660/view/762960796751757718</link>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/1295660/view/762960796751757718</guid>
+      <pubDate>Fri, 18 Dec 2026 15:08:38 +0000</pubDate>
+      <category>Civilization VII</category>
+      <description>&lt;div class="bb_h1"&gt;Welcome back!&lt;/div&gt;&lt;p class="bb_paragraph"&gt;Hey &lt;i&gt;Civ &lt;/i&gt;fans, welcome back to the final This Month in &lt;i&gt;Civ &lt;/i&gt;for year two of &lt;i&gt;Civilization VII&lt;/i&gt;!&lt;/p&gt;&lt;p class="bb_paragraph"&gt;2026 has been a milestone year in many ways, marking the 35th anniversary of &lt;i&gt;Civilization&lt;/i&gt;, and the 30th anniversary of Firaxis. We kicked off the year with our first ever Feature Workshop—a brand-new experiment that invited players into the design room and resulted in our biggest, most comm</description>
+    </item>
     <item>
       <title>The First Descendant Hotfix 1.4.12c</title>
       <link>https://store.steampowered.com/news/app/2074920/view/234913738898014741</link>
@@ -77,6 +85,14 @@
       <pubDate>Wed, 16 Dec 2026 04:42:46 +0000</pubDate>
       <category>Apex Legends</category>
       <description>&lt;p class="bb_paragraph"&gt;✅FIXED: &lt;br /&gt;- Fixed an issue that caused Ranked matchmaking to be temporarily unavailable. &lt;br /&gt;- Fixed an issue that blocked players in the New User flow from entering matches.&lt;br /&gt;- Resolved an issue resulting in players receiving an abandonment penalty at the end of certain Winter Express matches. &lt;br /&gt;- Fixed an issue causing players’ shop tabs to appear empty.&lt;/p&gt;&lt;p class="bb_paragraph"&gt;🛠️ADJUSTED: &lt;br /&gt;- Made adjustments to Winter Express’ matchmaking to short</description>
+    </item>
+    <item>
+      <title>Developer Update: Creator Playtest Feedback &amp; Next Steps</title>
+      <link>https://store.steampowered.com/news/app/251570/view/553543412010189339</link>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/251570/view/553543412010189339</guid>
+      <pubDate>Fri, 18 Dec 2026 18:02:39 +0000</pubDate>
+      <category>7 Days to Die</category>
+      <description>&lt;p class="bb_paragraph"&gt;Hello Survivors! &lt;br /&gt;&lt;br /&gt;This month, members of our Creator Program got the chance to play an in-development build of Bandits and share their experiences through streams and videos. Thank you to every creator who jumped in, and to everyone who watched, shared feedback, and filled out the community survey. &lt;br /&gt; &lt;br /&gt;Throughout the playtest, the team followed along closely. We watched streams and videos, read your survey responses and feedback, and looked at gameplay</description>
     </item>
     <item>
       <title>PAYDAY 2: Update 250 Changelog</title>
@@ -207,26 +223,10 @@
       <description>An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:&lt;br /&gt;&lt;ul class="bb_ul"&gt;&lt;li&gt;Security and stability improvements&lt;br /&gt;&lt;/li&gt;&lt;li&gt;Fixed Explosive Headshot working on invulnerable target (community fix from HyperionCoding)&lt;br /&gt;&lt;/li&gt;&lt;li&gt;Fixed missing BLU team normal map for Mr. Juice (community fix from Chickenman)&lt;br /&gt;&lt;/li&gt;&lt;li&gt;Fixed itemtest freezing the game when adding a cosmetic&lt;br /&gt;&lt;/li&gt;&lt;li&gt;Fix</description>
     </item>
     <item>
-      <title>Warframe: Tau Official Soundtrack</title>
-      <link>https://store.steampowered.com/news/app/230410/view/715672383014307933</link>
-      <guid isPermaLink="true">https://store.steampowered.com/news/app/230410/view/715672383014307933</guid>
-      <pubDate>Tue, 15 Dec 2026 17:37:18 +0000</pubDate>
-      <category>Warframe</category>
-      <description>Our most expansive update ever is now yours to explore, opening up a new Star Chart set among the twin suns of the distant Tau System — beginning with the ring city of Fornax. This gritty, noir-themed Sentient world inspired musical numbers that have already become a treasured part of Warframe's ever-expanding canon, and we're pleased to bring them to your ears with our latest soundtrack release.&lt;br /&gt;&lt;br /&gt;To help bring Fornax to life, the masterful Warframe Sound Team realized their own, fresh</description>
-    </item>
-    <item>
-      <title>Fair Play: December 2026</title>
-      <link>https://store.steampowered.com/news/app/236390/view/681895385810077641</link>
-      <guid isPermaLink="true">https://store.steampowered.com/news/app/236390/view/681895385810077641</guid>
-      <pubDate>Tue, 15 Dec 2026 16:31:28 +0000</pubDate>
-      <category>War Thunder</category>
-      <description>&lt;p class="bb_paragraph"&gt;&lt;img src="https://clan.fastly.steamstatic.com/images/4649813/dbfee5603f9da529f0681f3dee3558ea220f997d.jpg" /&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;Your reports and our anti-cheat systems continue to help us in the fight against cheaters. As is tradition, we’re sharing information about the bans issued since last &lt;a class="bb_link" href="https://steamcommunity.com/linkfilter/?u=https%3A%2F%2Fwarthunder.com%2Fen%2Fnews%2F10159-fair-play-fair-play-august-2026-en" rel=" noopener" targe</description>
-    </item>
-    <item>
       <title>News ArticleAugust 28, 2026Football Ultimate Team™ 26 - Pre-Season</title>
       <link>https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-pre-season</link>
       <guid isPermaLink="true">https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-pre-season</guid>
-      <pubDate>Fri, 18 Dec 2026 14:42:08 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 20:19:54 +0000</pubDate>
       <category>EA SPORTS FC 26</category>
       <description></description>
     </item>
@@ -234,7 +234,7 @@
       <title>News ArticleAugust 13, 2026Football Ultimate Team™ 26 - World Tour Season 10: Pre-Season</title>
       <link>https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-season-10</link>
       <guid isPermaLink="true">https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-season-10</guid>
-      <pubDate>Fri, 18 Dec 2026 14:42:08 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 20:19:54 +0000</pubDate>
       <category>EA SPORTS FC 26</category>
       <description></description>
     </item>
@@ -242,7 +242,7 @@
       <title>Flying High: Football Manager and Brighton extend partnership for the new season</title>
       <link>https://www.footballmanager.com/news/flying-high-football-manager-and-brighton-extend-partnership-new-season</link>
       <guid isPermaLink="true">https://www.footballmanager.com/news/flying-high-football-manager-and-brighton-extend-partnership-new-season</guid>
-      <pubDate>Fri, 18 Dec 2026 14:42:08 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 20:19:54 +0000</pubDate>
       <category>Football Manager 26</category>
       <description></description>
     </item>
@@ -250,7 +250,7 @@
       <title>FM26 International Management Update Now Live</title>
       <link>https://www.footballmanager.com/news/fm26-international-management-update-now-live</link>
       <guid isPermaLink="true">https://www.footballmanager.com/news/fm26-international-management-update-now-live</guid>
-      <pubDate>Fri, 18 Dec 2026 14:42:08 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 20:19:54 +0000</pubDate>
       <category>Football Manager 26</category>
       <description></description>
     </item>
@@ -277,6 +277,14 @@
       <pubDate>Wed, 16 Dec 2026 10:00:20 +0000</pubDate>
       <category>Elder Scrolls Online</category>
       <description>&lt;img src="https://esosslfiles-a.akamaihd.net/ape/uploads/2026/12/f74ba35e2828426db61edd045b528b8e.jpg" /&gt;                                                                                     &lt;br /&gt;&lt;i&gt;ZeniMax Online Studio's Co-Studio Head and Game Director Nick Giacomini shares his thoughts on ESO's 2026 and future.&lt;/i&gt;&lt;br /&gt; &lt;br /&gt;As another year in Tamriel comes to a close, I want to start by thanking everyone in the community who spent it with us. I've said it before: &lt;i&gt;ESO &lt;/i&gt;is nothing wit</description>
+    </item>
+    <item>
+      <title>Vampire Party is out now!</title>
+      <link>https://store.steampowered.com/news/app/1794680/view/562550611789218288</link>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/1794680/view/562550611789218288</guid>
+      <pubDate>Fri, 18 Dec 2026 19:20:37 +0000</pubDate>
+      <category>Vampire Survivors</category>
+      <description>Thought we were done for the year? Me too 🤷‍♂️&lt;br /&gt;&lt;br /&gt;As a fan of local multiplayer and couch co-op games, I've been wanting to make something like Vampire Party for over 20 years. For years, no matter what modern hardware we had available, gaming nights with friends would always end up with us dusting off a PlayStation to play Crash Bash or Poy Poy.&lt;br /&gt;&lt;br /&gt;Part of the reason I'd wanted to make one of those silly little games myself was that it would be easy to make (well, &lt;i&gt;I thought&lt;/</description>
     </item>
     <item>
       <title>[Important][Advance Notice] About the Upcoming Ver.1.5.5 Cross-Platform Update</title>
@@ -309,14 +317,6 @@
       <pubDate>Thu, 17 Dec 2026 11:38:15 +0000</pubDate>
       <category>Deep Rock Galactic</category>
       <description>&lt;p class="bb_paragraph"&gt;&lt;img src="https://clan.fastly.steamstatic.com/images/27142043/c8299b3c30d80ab8911c75da299d9afa8a961c19.jpg" /&gt;&lt;/p&gt;&lt;div class="bb_h3"&gt;Hello Miners,&lt;/div&gt;&lt;p class="bb_paragraph"&gt;The Yuletide 2026 event is live, and we are fixing a few minor issues with the patch. &lt;br /&gt;&lt;br /&gt;With Love,&lt;br /&gt;&lt;i&gt;The Ghost Ship Crew and The Invisible Walls Team&lt;/i&gt;&lt;/p&gt;&lt;div class="bb_h3"&gt; — PATCH NOTES —&lt;/div&gt;&lt;ul class="bb_ul"&gt;&lt;li&gt;&lt;p class="bb_paragraph"&gt;Fixed Taunt and Fear The Beard hitting u</description>
-    </item>
-    <item>
-      <title>FICSMAS Hotfix v1.2.5.3</title>
-      <link>https://store.steampowered.com/news/app/526870/view/688650672310061611</link>
-      <guid isPermaLink="true">https://store.steampowered.com/news/app/526870/view/688650672310061611</guid>
-      <pubDate>Tue, 15 Dec 2026 17:24:54 +0000</pubDate>
-      <category>Satisfactory</category>
-      <description>&lt;p class="bb_paragraph"&gt;&lt;b&gt;Hi Pioneers!&lt;/b&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;&lt;b&gt; &lt;/b&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;Today’s patch is a last-minute critical hotfix for the FICSMAS event to fix the issue where the Snow Dispenser wasn’t working, additionally we included a potential fix for Window’s Smart App Control preventing the application from launching in some scenarios.&lt;/p&gt;&lt;p class="bb_paragraph"&gt; &lt;/p&gt;&lt;p class="bb_paragraph"&gt;FICSMAS is currently active and If you’ve never heard of FICSMAS before… In t</description>
     </item>
   </channel>
 </rss>
