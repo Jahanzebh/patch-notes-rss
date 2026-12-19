@@ -4,7 +4,7 @@
     <title>Jay Respawns — Patch Notes (Official Sources Only)</title>
     <link>https://jayrespawns.com</link>
     <description>Official patch notes from developer and publisher sources. No press outlets. Updated daily.</description>
-    <lastBuildDate>Sat, 19 Dec 2026 13:53:03 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 19:31:25 +0000</lastBuildDate>
     <atom:link href="https://jahanzebh.github.io/patch-notes-rss/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>This Month in Civ: December Update and News Recap</title>
@@ -63,12 +63,12 @@
       <description>&lt;p class="bb_paragraph"&gt;Greetings, Rivals!&lt;/p&gt;&lt;p class="bb_paragraph"&gt;We're thrilled to announce the upcoming patch drops on December 17th, 2026, at 09 : 00 : 00 (UTC)!&lt;/p&gt;&lt;p class="bb_paragraph"&gt;No server downtime; just patch and play! Here's what's coming your way:&lt;/p&gt;&lt;p class="bb_paragraph"&gt; &lt;/p&gt;&lt;div class="bb_h2"&gt;&lt;b&gt;All-New Content&lt;/b&gt;&lt;/div&gt;&lt;div class="bb_h3"&gt;&lt;b&gt;New In Store&lt;/b&gt;&lt;/div&gt;&lt;p class="bb_paragraph"&gt;- Captain America - Avengers: Doomsday Bundle&lt;br /&gt;- Winter Soldier - Avengers: Dooms</description>
     </item>
     <item>
-      <title>Anti-Cheat Enforcement Update - 12/16/2026</title>
-      <link>https://store.steampowered.com/news/app/1172470/view/675140507765047876</link>
-      <guid isPermaLink="true">https://store.steampowered.com/news/app/1172470/view/675140507765047876</guid>
-      <pubDate>Wed, 16 Dec 2026 18:08:31 +0000</pubDate>
-      <category>Apex Legends</category>
-      <description>&lt;p class="bb_paragraph"&gt;&lt;img src="https://clan.fastly.steamstatic.com/images/38098458/e3c6a7f3592c3df272692b74fa1502e4c15a57bf.png" /&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;We are continuing to expand our anti-cheat efforts across all platforms, with a particular focus on addressing unauthorized controller hardware and software that provide unfair gameplay advantages.&lt;/p&gt;&lt;div class="bb_h1"&gt;&lt;b&gt;Controller Cheating Enforcement&lt;/b&gt;&lt;/div&gt;&lt;p class="bb_paragraph"&gt;New detection tools have strengthened enforcement </description>
+      <title>PAYDAY 2: Update 250.1 Changelog</title>
+      <link>https://store.steampowered.com/news/app/218620/view/767464395378787025</link>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/218620/view/767464395378787025</guid>
+      <pubDate>Sat, 19 Dec 2026 14:32:44 +0000</pubDate>
+      <category>PAYDAY 2</category>
+      <description>&lt;div class="bb_h1"&gt;Hello Heisters&lt;/div&gt;&lt;p class="bb_paragraph"&gt;The elves are on it.&lt;/p&gt;&lt;p class="bb_paragraph"&gt;&lt;/p&gt;&lt;div class="bb_h1"&gt;&lt;b&gt;PAYDAY 2: Update 250.1 Changelog&lt;/b&gt;&lt;/div&gt;&lt;div class="bb_h2"&gt;Download Size: 12MB&lt;/div&gt;&lt;p class="bb_paragraph"&gt;&lt;/p&gt;&lt;div class="bb_h3"&gt;General&lt;/div&gt;&lt;ul class="bb_ul"&gt;&lt;li&gt;&lt;p class="bb_paragraph"&gt;Fixed crash when selecting Vlad in the contract broker if the user does not own the Buluc's Mansion heist&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p class="bb_paragraph"&gt;Fixed Breakin' Feds being Hox</description>
     </item>
     <item>
       <title>Infantry in War Thunder: Testing Confrontation in the Fourth Phase!</title>
@@ -199,26 +199,10 @@
       <description>&lt;img src="https://clan.fastly.steamstatic.com/images/3381077/12a435309a64d041ae1f50c80b5485f6553342fc/english.jpg" /&gt;&lt;br /&gt;For the second consecutive Major, FURIA reached the Major Grand Finals in strong form, finishing undefeated in Stage III. And this time, facing Natus Vincere, they would finish the job and capture the organization's first Major Championship.&lt;br /&gt;&lt;br /&gt;FURIA would take the first two maps in the best of five series, winning 13:5 and 13:7 on Dust II and Ancient. Natus Vincere </description>
     </item>
     <item>
-      <title>HOI IV Patch 1.20.2.1</title>
-      <link>https://store.steampowered.com/news/app/394360/view/719049969795862563</link>
-      <guid isPermaLink="true">https://store.steampowered.com/news/app/394360/view/719049969795862563</guid>
-      <pubDate>Wed, 16 Dec 2026 14:05:59 +0000</pubDate>
-      <category>Hearts of Iron IV</category>
-      <description>Generals!&lt;br /&gt;&lt;br /&gt;We discovered some multiplayer issues and wanted to fix them before we go off on holiday. That is all, see you in 2027!&lt;br /&gt;&lt;br /&gt;&lt;br /&gt;&lt;b&gt;&lt;i&gt;/Batya&lt;/i&gt;&lt;/b&gt;&lt;br /&gt;&lt;br /&gt;&lt;div class="bb_h2"&gt;&lt;u&gt;&lt;b&gt;Patch Notes&lt;/b&gt;&lt;/u&gt;&lt;/div&gt;&lt;div class="bb_h3"&gt;&lt;b&gt;Multiplayer&lt;/b&gt;&lt;/div&gt;&lt;ul class="bb_ul"&gt;&lt;li&gt; Fixed a bug where legit clients would get kicked from MP games on accident&lt;br /&gt;&lt;/li&gt;&lt;li&gt; Fixed a bug where non-host clients can't lower subject autonomy or reinstate a government in exile&lt;/li&gt;&lt;</description>
-    </item>
-    <item>
-      <title>Vehicles, Decals and Decorations Await You in the New Year’s Action Movie Event!</title>
-      <link>https://store.steampowered.com/news/app/236390/view/714547004504539305</link>
-      <guid isPermaLink="true">https://store.steampowered.com/news/app/236390/view/714547004504539305</guid>
-      <pubDate>Wed, 16 Dec 2026 14:03:06 +0000</pubDate>
-      <category>War Thunder</category>
-      <description>&lt;p class="bb_paragraph"&gt;&lt;img src="https://clan.fastly.steamstatic.com/images/4649813/6b6f0faa0db8bff05551657f7ed1471ef69f5cc1.jpg" /&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;Beneath the night sky, a brilliant blossom of an explosion unfolds. Stunt performers go flying, executing rehearsed somersaults in mid-air, while the camera operator captures the stunt from the perfect angle. “Cut! ... That’s a wrap!”&lt;/p&gt;&lt;p class="bb_paragraph"&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;War Thunder is packed</description>
-    </item>
-    <item>
       <title>News ArticleAugust 28, 2026Football Ultimate Team™ 26 - Pre-Season</title>
       <link>https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-pre-season</link>
       <guid isPermaLink="true">https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-pre-season</guid>
-      <pubDate>Sat, 19 Dec 2026 13:53:03 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 19:31:25 +0000</pubDate>
       <category>EA SPORTS FC 26</category>
       <description></description>
     </item>
@@ -226,7 +210,7 @@
       <title>News ArticleAugust 13, 2026Football Ultimate Team™ 26 - World Tour Season 10: Pre-Season</title>
       <link>https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-season-10</link>
       <guid isPermaLink="true">https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-season-10</guid>
-      <pubDate>Sat, 19 Dec 2026 13:53:03 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 19:31:25 +0000</pubDate>
       <category>EA SPORTS FC 26</category>
       <description></description>
     </item>
@@ -234,7 +218,7 @@
       <title>Flying High: Football Manager and Brighton extend partnership for the new season</title>
       <link>https://www.footballmanager.com/news/flying-high-football-manager-and-brighton-extend-partnership-new-season</link>
       <guid isPermaLink="true">https://www.footballmanager.com/news/flying-high-football-manager-and-brighton-extend-partnership-new-season</guid>
-      <pubDate>Sat, 19 Dec 2026 13:53:03 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 19:31:25 +0000</pubDate>
       <category>Football Manager 26</category>
       <description></description>
     </item>
@@ -242,7 +226,7 @@
       <title>FM26 International Management Update Now Live</title>
       <link>https://www.footballmanager.com/news/fm26-international-management-update-now-live</link>
       <guid isPermaLink="true">https://www.footballmanager.com/news/fm26-international-management-update-now-live</guid>
-      <pubDate>Sat, 19 Dec 2026 13:53:03 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 19:31:25 +0000</pubDate>
       <category>Football Manager 26</category>
       <description></description>
     </item>
