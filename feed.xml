@@ -4,7 +4,7 @@
     <title>Jay Respawns — Patch Notes (Official Sources Only)</title>
     <link>https://jayrespawns.com</link>
     <description>Official patch notes from developer and publisher sources. No press outlets. Updated daily.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 20:19:54 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 03:58:22 +0000</lastBuildDate>
     <atom:link href="https://jahanzebh.github.io/patch-notes-rss/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>This Month in Civ: December Update and News Recap</title>
@@ -85,6 +85,14 @@
       <pubDate>Wed, 16 Dec 2026 04:42:46 +0000</pubDate>
       <category>Apex Legends</category>
       <description>&lt;p class="bb_paragraph"&gt;✅FIXED: &lt;br /&gt;- Fixed an issue that caused Ranked matchmaking to be temporarily unavailable. &lt;br /&gt;- Fixed an issue that blocked players in the New User flow from entering matches.&lt;br /&gt;- Resolved an issue resulting in players receiving an abandonment penalty at the end of certain Winter Express matches. &lt;br /&gt;- Fixed an issue causing players’ shop tabs to appear empty.&lt;/p&gt;&lt;p class="bb_paragraph"&gt;🛠️ADJUSTED: &lt;br /&gt;- Made adjustments to Winter Express’ matchmaking to short</description>
+    </item>
+    <item>
+      <title>Tau Weekend Alerts Are Live!</title>
+      <link>https://store.steampowered.com/news/app/230410/view/553543412010189392</link>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/230410/view/553543412010189392</guid>
+      <pubDate>Fri, 18 Dec 2026 21:57:35 +0000</pubDate>
+      <category>Warframe</category>
+      <description>&lt;div class="bb_h3"&gt;Your journey to Tau awaits, Tenno! &lt;/div&gt;&lt;br /&gt;Whether you’re already exploring everything our latest update has to offer or are still working your way towards Tau, jump into Warframe this weekend and take advantage of a special set of limited-time Alerts. &lt;br /&gt;&lt;br /&gt;&lt;b&gt;From now until December 26 at 11 a.m. ET&lt;/b&gt;, complete limited-time Alerts to earn an Umbra Forma, a &lt;b&gt;Primary Arcane Adapter&lt;/b&gt;, the &lt;b&gt;Fornax Alliance Ace Card&lt;/b&gt;, and &lt;b&gt;20,000 Chips&lt;/b&gt;.&lt;br /&gt;&lt;br /&gt;&lt;img</description>
     </item>
     <item>
       <title>Developer Update: Creator Playtest Feedback &amp; Next Steps</title>
@@ -215,18 +223,10 @@
       <description>&lt;p class="bb_paragraph"&gt;&lt;img src="https://clan.fastly.steamstatic.com/images/4649813/5528c23da769df6c30e038cca0d36744d160500f.jpg" /&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;Spectre 35 introduces the F-35 Lightning II jet for all nations aside from the USSR and China, who get the Su-35S and J-35 respectively! These modern jets feature excellent flight performance and advanced air-to-air weaponry, while the F-35 and J-35 feature stealth capabilities, making them supreme contenders in top-tier jet battles. For</description>
     </item>
     <item>
-      <title>Team Fortress 2 Update Released</title>
-      <link>https://store.steampowered.com/news/app/440/view/672888707941925016</link>
-      <guid isPermaLink="true">https://store.steampowered.com/news/app/440/view/672888707941925016</guid>
-      <pubDate>Wed, 16 Dec 2026 01:40:15 +0000</pubDate>
-      <category>Team Fortress 2</category>
-      <description>An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:&lt;br /&gt;&lt;ul class="bb_ul"&gt;&lt;li&gt;Security and stability improvements&lt;br /&gt;&lt;/li&gt;&lt;li&gt;Fixed Explosive Headshot working on invulnerable target (community fix from HyperionCoding)&lt;br /&gt;&lt;/li&gt;&lt;li&gt;Fixed missing BLU team normal map for Mr. Juice (community fix from Chickenman)&lt;br /&gt;&lt;/li&gt;&lt;li&gt;Fixed itemtest freezing the game when adding a cosmetic&lt;br /&gt;&lt;/li&gt;&lt;li&gt;Fix</description>
-    </item>
-    <item>
       <title>News ArticleAugust 28, 2026Football Ultimate Team™ 26 - Pre-Season</title>
       <link>https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-pre-season</link>
       <guid isPermaLink="true">https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-pre-season</guid>
-      <pubDate>Fri, 18 Dec 2026 20:19:54 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 03:58:22 +0000</pubDate>
       <category>EA SPORTS FC 26</category>
       <description></description>
     </item>
@@ -234,7 +234,7 @@
       <title>News ArticleAugust 13, 2026Football Ultimate Team™ 26 - World Tour Season 10: Pre-Season</title>
       <link>https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-season-10</link>
       <guid isPermaLink="true">https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-season-10</guid>
-      <pubDate>Fri, 18 Dec 2026 20:19:54 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 03:58:22 +0000</pubDate>
       <category>EA SPORTS FC 26</category>
       <description></description>
     </item>
@@ -242,7 +242,7 @@
       <title>Flying High: Football Manager and Brighton extend partnership for the new season</title>
       <link>https://www.footballmanager.com/news/flying-high-football-manager-and-brighton-extend-partnership-new-season</link>
       <guid isPermaLink="true">https://www.footballmanager.com/news/flying-high-football-manager-and-brighton-extend-partnership-new-season</guid>
-      <pubDate>Fri, 18 Dec 2026 20:19:54 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 03:58:22 +0000</pubDate>
       <category>Football Manager 26</category>
       <description></description>
     </item>
@@ -250,7 +250,7 @@
       <title>FM26 International Management Update Now Live</title>
       <link>https://www.footballmanager.com/news/fm26-international-management-update-now-live</link>
       <guid isPermaLink="true">https://www.footballmanager.com/news/fm26-international-management-update-now-live</guid>
-      <pubDate>Fri, 18 Dec 2026 20:19:54 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 03:58:22 +0000</pubDate>
       <category>Football Manager 26</category>
       <description></description>
     </item>
