@@ -4,7 +4,7 @@
     <title>Jay Respawns — Patch Notes (Official Sources Only)</title>
     <link>https://jayrespawns.com</link>
     <description>Official patch notes from developer and publisher sources. No press outlets. Updated daily.</description>
-    <lastBuildDate>Sun, 20 Dec 2026 14:05:47 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:48:29 +0000</lastBuildDate>
     <atom:link href="https://jahanzebh.github.io/patch-notes-rss/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>This Month in Civ: December Update and News Recap</title>
@@ -60,7 +60,7 @@
       <guid isPermaLink="true">https://store.steampowered.com/news/app/236390/view/767464395378786998</guid>
       <pubDate>Sat, 19 Dec 2026 06:35:35 +0000</pubDate>
       <category>War Thunder</category>
-      <description>&lt;img src="https://clan.fastly.steamstatic.com/images/4649813/d66fbf64694823ff8108572f51a5f97fb097c0db.png" /&gt;&lt;br /&gt;&lt;br /&gt;&lt;div class="bb_h1"&gt;Welcome to the 255th War Thunder Steam Screenshot Competition!&lt;/div&gt;&lt;br /&gt;Your screenshots last week were fantastic! This week brought the last major update of 2026, Spectre 35. There are many new vehicles as well as some new and reworked locations to take a closer look at! Pick out your favorite new vehicle or showcase any of your old favorites on the new l</description>
+      <description>&lt;img src="https://clan.akamai.steamstatic.com/images/4649813/d66fbf64694823ff8108572f51a5f97fb097c0db.png" /&gt;&lt;br /&gt;&lt;br /&gt;&lt;div class="bb_h1"&gt;Welcome to the 255th War Thunder Steam Screenshot Competition!&lt;/div&gt;&lt;br /&gt;Your screenshots last week were fantastic! This week brought the last major update of 2026, Spectre 35. There are many new vehicles as well as some new and reworked locations to take a closer look at! Pick out your favorite new vehicle or showcase any of your old favorites on the new l</description>
     </item>
     <item>
       <title>Tau Weekend Alerts Are Live!</title>
@@ -92,7 +92,7 @@
       <guid isPermaLink="true">https://store.steampowered.com/news/app/236390/view/767464395378786851</guid>
       <pubDate>Fri, 18 Dec 2026 12:32:20 +0000</pubDate>
       <category>War Thunder</category>
-      <description>&lt;p class="bb_paragraph"&gt;&lt;img src="https://clan.fastly.steamstatic.com/images/4649813/9f21ef162424c37ac248a1b9cd8b7140759f3d9f.jpg" /&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;&lt;/p&gt;&lt;div class="bb_h3"&gt;&lt;b&gt;Aircraft&lt;/b&gt;&lt;/div&gt;&lt;ul class="bb_ul"&gt;&lt;li&gt;&lt;p class="bb_paragraph"&gt;&lt;b&gt;F-35A (all variants), F-35I, F-15C Golden Eagle, F-15EX, F-15IA Ra’am II, EF-2000 (AESA), Typhoon (AESA), F-2000A (AESA), Su-35S, Su-30SM2, J-35, J-16, J-15T, Rafale (all variants), JAS39E&lt;/b&gt; — the Battle Rating in Ground Realistic Battles has b</description>
+      <description>&lt;p class="bb_paragraph"&gt;&lt;img src="https://clan.akamai.steamstatic.com/images/4649813/9f21ef162424c37ac248a1b9cd8b7140759f3d9f.jpg" /&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;&lt;/p&gt;&lt;div class="bb_h3"&gt;&lt;b&gt;Aircraft&lt;/b&gt;&lt;/div&gt;&lt;ul class="bb_ul"&gt;&lt;li&gt;&lt;p class="bb_paragraph"&gt;&lt;b&gt;F-35A (all variants), F-35I, F-15C Golden Eagle, F-15EX, F-15IA Ra’am II, EF-2000 (AESA), Typhoon (AESA), F-2000A (AESA), Su-35S, Su-30SM2, J-35, J-16, J-15T, Rafale (all variants), JAS39E&lt;/b&gt; — the Battle Rating in Ground Realistic Battles has b</description>
     </item>
     <item>
       <title>Festive Gifts and Promotions in War Thunder!</title>
@@ -100,7 +100,7 @@
       <guid isPermaLink="true">https://store.steampowered.com/news/app/236390/view/767464395378786676</guid>
       <pubDate>Fri, 18 Dec 2026 11:05:29 +0000</pubDate>
       <category>War Thunder</category>
-      <description>&lt;p class="bb_paragraph"&gt;&lt;img src="https://clan.fastly.steamstatic.com/images/4649813/aad586d1dd89ff57922aeb52adbdfc3a66e27118.jpg" /&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;The winter holiday celebrations are underway, so come join the fun! Decorations, decals, and four vehicles await you in the New Year’s Action Movie event. You can now pick up some awesome hardware in-game at half price, and it’s the perfect time to spend some spare Silver Lions on Snowmen silver trophies. Don’</description>
+      <description>&lt;p class="bb_paragraph"&gt;&lt;img src="https://clan.akamai.steamstatic.com/images/4649813/aad586d1dd89ff57922aeb52adbdfc3a66e27118.jpg" /&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;The winter holiday celebrations are underway, so come join the fun! Decorations, decals, and four vehicles await you in the New Year’s Action Movie event. You can now pick up some awesome hardware in-game at half price, and it’s the perfect time to spend some spare Silver Lions on Snowmen silver trophies. Don’</description>
     </item>
     <item>
       <title>DEV DIVE | 2026 Recap, Development Update &amp; Holiday Special</title>
@@ -111,34 +111,10 @@
       <description>&lt;p class="bb_paragraph"&gt;It’s time for our final DEV DIVE of 2026! 🤿&lt;/p&gt;&lt;p class="bb_paragraph"&gt;What a year it’s been! Today, we’re looking back at some of our biggest milestones and sharing updates on the Subnautica 2 DLC, modding support, BANCHO THE CHEF, and more.&lt;/p&gt;&lt;p class="bb_paragraph"&gt;And since it’s the holiday season, we’ve prepared something a little special. Ever wondered how to make Hot Pepper Tuna in real life? 🌶️&lt;/p&gt;&lt;p class="bb_paragraph"&gt;&lt;b&gt;On DEV DIVE Today:&lt;/b&gt;&lt;/p&gt;&lt;ul class="bb</description>
     </item>
     <item>
-      <title>ROAM ALONe - Rustmas 2026</title>
-      <link>https://store.steampowered.com/news/app/252490/view/762960796751757701</link>
-      <guid isPermaLink="true">https://store.steampowered.com/news/app/252490/view/762960796751757701</guid>
-      <pubDate>Thu, 17 Dec 2026 18:26:24 +0000</pubDate>
-      <category>Rust</category>
-      <description>&lt;div class="bb_h2"&gt;CHRISTMAS IN-GAME EVENT&lt;/div&gt;&lt;p class="bb_paragraph"&gt;Season's Beatings!&lt;br /&gt;&lt;br /&gt;It's that time of year again when the sound of jingle bells is almost as exciting as a distant rocket raid.&lt;br /&gt;&lt;br /&gt;From all of us at Facepunch, Merry Christmas and a Happy New Year! Thank you for another year of farming, fighting, and making questionable decisions - Rustmas has officially arrived on the island!&lt;/p&gt;&lt;p class="bb_paragraph"&gt;&lt;img src="https://files.facepunch.com/kaan_/2026/Decem</description>
-    </item>
-    <item>
-      <title>Save up to 90% this holiday season!</title>
-      <link>https://store.steampowered.com/news/app/359550/view/684147185623762518</link>
-      <guid isPermaLink="true">https://store.steampowered.com/news/app/359550/view/684147185623762518</guid>
-      <pubDate>Thu, 17 Dec 2026 18:00:48 +0000</pubDate>
-      <category>Tom Clancy's Rainbow Six Siege</category>
-      <description>Check a few items off your holiday wishlist with deals on games and DLC during the Winter Sale.&lt;br /&gt;&lt;br /&gt;&lt;a class="bb_link" href="https://store.steampowered.com/app/359550?utm_source=steam-platform&amp;amp;utm_medium=crm-inapp&amp;amp;utm_campaign=sale-winter_2612&amp;amp;utm_content=steamnews&amp;amp;utm_term=r6s" rel="" target="_blank"&gt;https://store.steampowered.com/app/359550?utm_source=steam-platform&amp;amp;utm_medium=crm-inapp&amp;amp;utm_campaign=sale-winter_2612&amp;amp;utm_content=steamnews&amp;amp;utm_term=r6s&lt;/a&gt; </description>
-    </item>
-    <item>
-      <title>Live Balance Update | December 17, 2026</title>
-      <link>https://store.steampowered.com/news/app/381210/view/716798261583677551</link>
-      <guid isPermaLink="true">https://store.steampowered.com/news/app/381210/view/716798261583677551</guid>
-      <pubDate>Thu, 17 Dec 2026 15:02:46 +0000</pubDate>
-      <category>Dead by Daylight</category>
-      <description>&lt;p class="bb_paragraph"&gt;&lt;img src="https://clan.fastly.steamstatic.com/images/11814497/5beca7453f630da888b67f5911d625974e0fe25b.png" /&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;As the end of the year approaches, we wanted to leave you with one more Live Balance treat. Building on last week's changes, a combination of internal Killer data and your feedback (seriously, thank you!) has helped shape some additional tweaks to those Killers. It's important to remember that while the Backe</description>
-    </item>
-    <item>
       <title>News ArticleAugust 28, 2026Football Ultimate Team™ 26 - Pre-Season</title>
       <link>https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-pre-season</link>
       <guid isPermaLink="true">https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-pre-season</guid>
-      <pubDate>Sun, 20 Dec 2026 14:05:47 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 19:48:29 +0000</pubDate>
       <category>EA SPORTS FC 26</category>
       <description></description>
     </item>
@@ -146,7 +122,7 @@
       <title>News ArticleAugust 13, 2026Football Ultimate Team™ 26 - World Tour Season 10: Pre-Season</title>
       <link>https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-season-10</link>
       <guid isPermaLink="true">https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-season-10</guid>
-      <pubDate>Sun, 20 Dec 2026 14:05:47 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 19:48:29 +0000</pubDate>
       <category>EA SPORTS FC 26</category>
       <description></description>
     </item>
@@ -154,7 +130,7 @@
       <title>Flying High: Football Manager and Brighton extend partnership for the new season</title>
       <link>https://www.footballmanager.com/news/flying-high-football-manager-and-brighton-extend-partnership-new-season</link>
       <guid isPermaLink="true">https://www.footballmanager.com/news/flying-high-football-manager-and-brighton-extend-partnership-new-season</guid>
-      <pubDate>Sun, 20 Dec 2026 14:05:47 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 19:48:29 +0000</pubDate>
       <category>Football Manager 26</category>
       <description></description>
     </item>
@@ -162,7 +138,7 @@
       <title>FM26 International Management Update Now Live</title>
       <link>https://www.footballmanager.com/news/fm26-international-management-update-now-live</link>
       <guid isPermaLink="true">https://www.footballmanager.com/news/fm26-international-management-update-now-live</guid>
-      <pubDate>Sun, 20 Dec 2026 14:05:47 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 19:48:29 +0000</pubDate>
       <category>Football Manager 26</category>
       <description></description>
     </item>
