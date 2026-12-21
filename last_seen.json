@@ -1,89 +1,84 @@
 {
   "seen": {
-    "3046badc5d75": {
-      "url": "https://store.steampowered.com/news/app/1295660/view/762960796751757718",
-      "slug": "civilization-vii",
-      "ts": "2026-12-21T04:05:50.607805+00:00"
+    "c89cab8f270a": {
+      "url": "https://store.steampowered.com/news/app/1145350/view/711169304784011855",
+      "slug": "hades-ii",
+      "ts": "2026-12-21T17:36:20.451612+00:00"
+    },
+    "c7888342b9e0": {
+      "url": "https://store.steampowered.com/news/app/1623730/view/385784326414927033",
+      "slug": "palworld",
+      "ts": "2026-12-21T17:36:20.451628+00:00"
+    },
+    "0f097f324ef1": {
+      "url": "https://store.steampowered.com/news/app/1973530/view/370021728263341339",
+      "slug": "limbus-company",
+      "ts": "2026-12-21T17:36:20.451632+00:00"
     },
     "91b2aa60f2ed": {
       "url": "https://store.steampowered.com/news/app/1422450/view/448834719639929802",
       "slug": "deadlock",
-      "ts": "2026-12-21T04:05:50.607822+00:00"
+      "ts": "2026-12-21T17:36:20.451636+00:00"
     },
     "11c5c67fb5fe": {
       "url": "https://store.steampowered.com/news/app/218620/view/767464395378787025",
       "slug": "payday-2",
-      "ts": "2026-12-21T04:05:50.607827+00:00"
+      "ts": "2026-12-21T17:36:20.451638+00:00"
     },
     "e9d20c61dfe3": {
       "url": "https://store.steampowered.com/news/app/236390/view/767464395378786819",
       "slug": "war-thunder",
-      "ts": "2026-12-21T04:05:50.607830+00:00"
+      "ts": "2026-12-21T17:36:20.451642+00:00"
     },
     "64aab1b9fa26": {
       "url": "https://store.steampowered.com/news/app/236390/view/767464395378786998",
       "slug": "war-thunder",
-      "ts": "2026-12-21T04:05:50.607833+00:00"
+      "ts": "2026-12-21T17:36:20.451645+00:00"
     },
     "ceb21be3fdfb": {
       "url": "https://store.steampowered.com/news/app/230410/view/553543412010189392",
       "slug": "warframe",
-      "ts": "2026-12-21T04:05:50.607836+00:00"
+      "ts": "2026-12-21T17:36:20.451648+00:00"
     },
     "682cee4c744a": {
       "url": "https://store.steampowered.com/news/app/251570/view/553543412010189339",
       "slug": "7-days-to-die",
-      "ts": "2026-12-21T04:05:50.607839+00:00"
-    },
-    "df36775e2990": {
-      "url": "https://store.steampowered.com/news/app/218620/view/681895385810076422",
-      "slug": "payday-2",
-      "ts": "2026-12-21T04:05:50.607843+00:00"
-    },
-    "6fa523b15e18": {
-      "url": "https://store.steampowered.com/news/app/236390/view/767464395378786851",
-      "slug": "war-thunder",
-      "ts": "2026-12-21T04:05:50.607846+00:00"
-    },
-    "d147722231c9": {
-      "url": "https://store.steampowered.com/news/app/236390/view/767464395378786676",
-      "slug": "war-thunder",
-      "ts": "2026-12-21T04:05:50.607849+00:00"
-    },
-    "5ea8c764a0e2": {
-      "url": "https://store.steampowered.com/news/app/1868140/view/398169224348959249",
-      "slug": "dave-the-diver",
-      "ts": "2026-12-21T04:05:50.607853+00:00"
+      "ts": "2026-12-21T17:36:20.451652+00:00"
     },
     "3f1c7aab9ff4": {
       "url": "https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-pre-season",
       "slug": "ea-sports-fc-26",
-      "ts": "2026-12-21T04:05:50.607856+00:00"
+      "ts": "2026-12-21T17:36:20.451655+00:00"
     },
     "95cc965af55e": {
       "url": "https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-season-10",
       "slug": "ea-sports-fc-26",
-      "ts": "2026-12-21T04:05:50.607859+00:00"
+      "ts": "2026-12-21T17:36:20.451659+00:00"
     },
     "6c57154b53d1": {
       "url": "https://www.footballmanager.com/news/flying-high-football-manager-and-brighton-extend-partnership-new-season",
       "slug": "football-manager-26",
-      "ts": "2026-12-21T04:05:50.607862+00:00"
+      "ts": "2026-12-21T17:36:20.451662+00:00"
     },
     "35067046de1a": {
       "url": "https://www.footballmanager.com/news/fm26-international-management-update-now-live",
       "slug": "football-manager-26",
-      "ts": "2026-12-21T04:05:50.607864+00:00"
+      "ts": "2026-12-21T17:36:20.451665+00:00"
+    },
+    "93650efea931": {
+      "url": "https://store.steampowered.com/news/app/427520/view/553543412010190442",
+      "slug": "factorio",
+      "ts": "2026-12-21T17:36:20.451667+00:00"
+    },
+    "cd8a87b72693": {
+      "url": "https://store.steampowered.com/news/app/1604030/view/777597495540712776",
+      "slug": "v-rising",
+      "ts": "2026-12-21T17:36:20.451670+00:00"
     },
     "9d55f9d3bf74": {
       "url": "https://store.steampowered.com/news/app/1794680/view/562550611789218288",
       "slug": "vampire-survivors",
-      "ts": "2026-12-21T04:05:50.607867+00:00"
-    },
-    "c5139d22f3b6": {
-      "url": "https://store.steampowered.com/news/app/2909580/view/374525325788315849",
-      "slug": "viractal",
-      "ts": "2026-12-21T04:05:50.607870+00:00"
+      "ts": "2026-12-21T17:36:20.451673+00:00"
     }
   }
 }
