@@ -1,64 +1,74 @@
 {
   "seen": {
+    "80a2c8dd5c79": {
+      "url": "https://store.steampowered.com/news/app/553850/view/435323919973484529",
+      "slug": "helldivers-2",
+      "ts": "2026-12-22T21:15:47.752995+00:00"
+    },
     "c30f558bf7a4": {
       "url": "https://store.steampowered.com/news/app/2074920/view/234913738898015912",
       "slug": "the-first-descendant",
-      "ts": "2026-12-22T15:35:11.290730+00:00"
+      "ts": "2026-12-22T21:15:47.753019+00:00"
     },
     "c89cab8f270a": {
       "url": "https://store.steampowered.com/news/app/1145350/view/711169304784011855",
       "slug": "hades-ii",
-      "ts": "2026-12-22T15:35:11.290746+00:00"
+      "ts": "2026-12-22T21:15:47.753022+00:00"
     },
     "c7888342b9e0": {
       "url": "https://store.steampowered.com/news/app/1623730/view/385784326414927033",
       "slug": "palworld",
-      "ts": "2026-12-22T15:35:11.290751+00:00"
+      "ts": "2026-12-22T21:15:47.753024+00:00"
+    },
+    "54ae8234a128": {
+      "url": "https://store.steampowered.com/news/app/381210/view/392539724814746221",
+      "slug": "dead-by-daylight",
+      "ts": "2026-12-22T21:15:47.753027+00:00"
     },
     "7515d3fa2528": {
       "url": "https://store.steampowered.com/news/app/236390/view/767464395378788047",
       "slug": "war-thunder",
-      "ts": "2026-12-22T15:35:11.290754+00:00"
+      "ts": "2026-12-22T21:15:47.753029+00:00"
     },
     "0f097f324ef1": {
       "url": "https://store.steampowered.com/news/app/1973530/view/370021728263341339",
       "slug": "limbus-company",
-      "ts": "2026-12-22T15:35:11.290757+00:00"
+      "ts": "2026-12-22T21:15:47.753032+00:00"
     },
     "91b2aa60f2ed": {
       "url": "https://store.steampowered.com/news/app/1422450/view/448834719639929802",
       "slug": "deadlock",
-      "ts": "2026-12-22T15:35:11.290760+00:00"
+      "ts": "2026-12-22T21:15:47.753034+00:00"
     },
     "3f1c7aab9ff4": {
       "url": "https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-pre-season",
       "slug": "ea-sports-fc-26",
-      "ts": "2026-12-22T15:35:11.290763+00:00"
+      "ts": "2026-12-22T21:15:47.753037+00:00"
     },
     "95cc965af55e": {
       "url": "https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-season-10",
       "slug": "ea-sports-fc-26",
-      "ts": "2026-12-22T15:35:11.290766+00:00"
+      "ts": "2026-12-22T21:15:47.753039+00:00"
     },
     "6c57154b53d1": {
       "url": "https://www.footballmanager.com/news/flying-high-football-manager-and-brighton-extend-partnership-new-season",
       "slug": "football-manager-26",
-      "ts": "2026-12-22T15:35:11.290770+00:00"
+      "ts": "2026-12-22T21:15:47.753042+00:00"
     },
     "35067046de1a": {
       "url": "https://www.footballmanager.com/news/fm26-international-management-update-now-live",
       "slug": "football-manager-26",
-      "ts": "2026-12-22T15:35:11.290773+00:00"
+      "ts": "2026-12-22T21:15:47.753044+00:00"
     },
     "93650efea931": {
       "url": "https://store.steampowered.com/news/app/427520/view/553543412010190442",
       "slug": "factorio",
-      "ts": "2026-12-22T15:35:11.290776+00:00"
+      "ts": "2026-12-22T21:15:47.753046+00:00"
     },
     "cd8a87b72693": {
       "url": "https://store.steampowered.com/news/app/1604030/view/777597495540712776",
       "slug": "v-rising",
-      "ts": "2026-12-22T15:35:11.290779+00:00"
+      "ts": "2026-12-22T21:15:47.753048+00:00"
     }
   }
 }

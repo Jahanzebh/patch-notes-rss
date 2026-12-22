@@ -4,8 +4,16 @@
     <title>Jay Respawns — Patch Notes (Official Sources Only)</title>
     <link>https://jayrespawns.com</link>
     <description>Official patch notes from developer and publisher sources. No press outlets. Updated daily.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 15:35:11 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:15:47 +0000</lastBuildDate>
     <atom:link href="https://jahanzebh.github.io/patch-notes-rss/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Season’s Greetings for 2026 and Beyond!</title>
+      <link>https://store.steampowered.com/news/app/553850/view/435323919973484529</link>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/553850/view/435323919973484529</guid>
+      <pubDate>Tue, 22 Dec 2026 17:56:17 +0000</pubDate>
+      <category>Helldivers 2</category>
+      <description>&lt;p class="bb_paragraph"&gt;Welcome to the last two weeks of 2026, Helldivers! Over this year’s three Major Updates, we’ve taken the fight to the Automaton homeworld of Cyberstan, traversed the Illuminate Gateway to face the horrors of the Void, and are currently making the bots pay for invading the planets of Managed Democracy with their malevolent armada. Towards that end, Super Earth High Command has issued the Incandescent Wrath campaign and provisionally authorized rollout of the Buzzard bomber</description>
+    </item>
     <item>
       <title>(In-game) 12.24 (Thu) Event Info</title>
       <link>https://store.steampowered.com/news/app/2074920/view/234913738898015912</link>
@@ -20,7 +28,7 @@
       <guid isPermaLink="true">https://store.steampowered.com/news/app/1145350/view/711169304784011855</guid>
       <pubDate>Mon, 21 Dec 2026 16:33:55 +0000</pubDate>
       <category>Hades II</category>
-      <description>From all of us at Supergiant Games, thank you for all your support this past year!! We wish you a happy holiday season, filled with such revelry as young Zagreus and Melinoë are experiencing here.&lt;br /&gt;&lt;br /&gt;&lt;img src="https://clan.akamai.steamstatic.com/images/43315153/5e3e045991c474132305aeab1c3458d6c20c9355.png" /&gt;&lt;br /&gt;This festive new illustration is by our environment artist Joanne Tran, whose work you see literally everywhere you go in &lt;b&gt;Hades&lt;/b&gt; and &lt;b&gt;Hades II&lt;/b&gt;.&lt;br /&gt;&lt;br /&gt;&lt;div clas</description>
+      <description>From all of us at Supergiant Games, thank you for all your support this past year!! We wish you a happy holiday season, filled with such revelry as young Zagreus and Melinoë are experiencing here.&lt;br /&gt;&lt;br /&gt;&lt;img src="https://clan.fastly.steamstatic.com/images/43315153/5e3e045991c474132305aeab1c3458d6c20c9355.png" /&gt;&lt;br /&gt;This festive new illustration is by our environment artist Joanne Tran, whose work you see literally everywhere you go in &lt;b&gt;Hades&lt;/b&gt; and &lt;b&gt;Hades II&lt;/b&gt;.&lt;br /&gt;&lt;br /&gt;&lt;div clas</description>
     </item>
     <item>
       <title>v1.1.1: Bug fixes</title>
@@ -31,12 +39,20 @@
       <description>&lt;p class="bb_paragraph"&gt;Palworld version v1.1.1 has been released!&lt;/p&gt;&lt;p class="bb_paragraph"&gt;＝＝＝&lt;/p&gt;&lt;p class="bb_paragraph"&gt;▼Bug Fixes&lt;/p&gt;&lt;p class="bb_paragraph"&gt;・Fixed an issue where ceilings, floors, and walls were missing in some dungeons on Sakurajima.&lt;/p&gt;&lt;p class="bb_paragraph"&gt;・Fixed an issue where players could not place Fake Gold Bars, Schematics, or various Sphere Models on tables while standing on the ground.&lt;/p&gt;&lt;p class="bb_paragraph"&gt;・Fixed an issue where the Ancient Workbench, Anci</description>
     </item>
     <item>
+      <title>Art Wishes You a Very Bloody Holiday!</title>
+      <link>https://store.steampowered.com/news/app/381210/view/392539724814746221</link>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/381210/view/392539724814746221</guid>
+      <pubDate>Tue, 22 Dec 2026 16:05:28 +0000</pubDate>
+      <category>Dead by Daylight</category>
+      <description>&lt;p class="bb_paragraph"&gt;Happiness isn't found under a tree; it's found hanging on a hook near a mime in a Santa costume. Celebrate the season of giving with a special holiday gift from your dear friend Art the Clown. &lt;br /&gt;&lt;br /&gt;&lt;img src="https://clan.fastly.steamstatic.com/images/11814497/2baf98e487d9532db63bb76ef28e3fcbbefd02a4.jpg" /&gt;&lt;b&gt;Season's Bleedings&lt;/b&gt; &lt;/p&gt;&lt;p class="bb_paragraph"&gt;Wrap up the year with a feast for the ages. The Blood Feast is back to help you paint The Fog red with 3x t</description>
+    </item>
+    <item>
       <title>Update 2.63.0.32</title>
       <link>https://store.steampowered.com/news/app/236390/view/767464395378788047</link>
       <guid isPermaLink="true">https://store.steampowered.com/news/app/236390/view/767464395378788047</guid>
       <pubDate>Tue, 22 Dec 2026 14:57:32 +0000</pubDate>
       <category>War Thunder</category>
-      <description>&lt;p class="bb_paragraph"&gt;&lt;img src="https://clan.akamai.steamstatic.com/images/4649813/2f31f31399a967406efadc37693d299c833e5183.jpg" /&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;&lt;/p&gt;&lt;div class="bb_h3"&gt;&lt;b&gt;Aircraft&lt;/b&gt;&lt;/div&gt;&lt;ul class="bb_ul"&gt;&lt;li&gt;&lt;p class="bb_paragraph"&gt;When spawning in or switching to a plane or helicopter, the camera now uses the first view in the corresponding list of camera views available for cycling, instead of the default view for the game mode.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p class="bb_paragraph"&gt;&lt;b&gt;AGM-154</description>
+      <description>&lt;p class="bb_paragraph"&gt;&lt;img src="https://clan.fastly.steamstatic.com/images/4649813/2f31f31399a967406efadc37693d299c833e5183.jpg" /&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;&lt;/p&gt;&lt;div class="bb_h3"&gt;&lt;b&gt;Aircraft&lt;/b&gt;&lt;/div&gt;&lt;ul class="bb_ul"&gt;&lt;li&gt;&lt;p class="bb_paragraph"&gt;When spawning in or switching to a plane or helicopter, the camera now uses the first view in the corresponding list of camera views available for cycling, instead of the default view for the game mode.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p class="bb_paragraph"&gt;&lt;b&gt;AGM-154</description>
     </item>
     <item>
       <title>Planned Improvements to Schemacraft Beta and Update Schedule</title>
@@ -44,7 +60,7 @@
       <guid isPermaLink="true">https://store.steampowered.com/news/app/1973530/view/370021728263341339</guid>
       <pubDate>Mon, 21 Dec 2026 08:59:54 +0000</pubDate>
       <category>Limbus Company</category>
-      <description>Hello, this is Project Moon.&lt;br /&gt;&lt;br /&gt;First, we would like to thank all the Managers who played Schemacraft Beta and took the time to share their feedback through our survey.&lt;br /&gt;&lt;br /&gt;&lt;img src="https://clan.akamai.steamstatic.com/images/43587230/769053bb789fc8b86206cdfdd7700eb2930b83d1.png" /&gt;&lt;br /&gt;&lt;br /&gt;The survey helped us better understand the difficulties Managers encountered while playing Schemacraft and where the experience fell short of their expectations.&lt;br /&gt;&lt;br /&gt;Many Managers tol</description>
+      <description>Hello, this is Project Moon.&lt;br /&gt;&lt;br /&gt;First, we would like to thank all the Managers who played Schemacraft Beta and took the time to share their feedback through our survey.&lt;br /&gt;&lt;br /&gt;&lt;img src="https://clan.fastly.steamstatic.com/images/43587230/769053bb789fc8b86206cdfdd7700eb2930b83d1.png" /&gt;&lt;br /&gt;&lt;br /&gt;The survey helped us better understand the difficulties Managers encountered while playing Schemacraft and where the experience fell short of their expectations.&lt;br /&gt;&lt;br /&gt;Many Managers tol</description>
     </item>
     <item>
       <title>Street Brawl Hotfix - 12-19-2026</title>
@@ -58,7 +74,7 @@
       <title>News ArticleAugust 28, 2026Football Ultimate Team™ 26 - Pre-Season</title>
       <link>https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-pre-season</link>
       <guid isPermaLink="true">https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-pre-season</guid>
-      <pubDate>Tue, 22 Dec 2026 15:35:11 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 21:15:47 +0000</pubDate>
       <category>EA SPORTS FC 26</category>
       <description></description>
     </item>
@@ -66,7 +82,7 @@
       <title>News ArticleAugust 13, 2026Football Ultimate Team™ 26 - World Tour Season 10: Pre-Season</title>
       <link>https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-season-10</link>
       <guid isPermaLink="true">https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-season-10</guid>
-      <pubDate>Tue, 22 Dec 2026 15:35:11 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 21:15:47 +0000</pubDate>
       <category>EA SPORTS FC 26</category>
       <description></description>
     </item>
@@ -74,7 +90,7 @@
       <title>Flying High: Football Manager and Brighton extend partnership for the new season</title>
       <link>https://www.footballmanager.com/news/flying-high-football-manager-and-brighton-extend-partnership-new-season</link>
       <guid isPermaLink="true">https://www.footballmanager.com/news/flying-high-football-manager-and-brighton-extend-partnership-new-season</guid>
-      <pubDate>Tue, 22 Dec 2026 15:35:11 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 21:15:47 +0000</pubDate>
       <category>Football Manager 26</category>
       <description></description>
     </item>
@@ -82,7 +98,7 @@
       <title>FM26 International Management Update Now Live</title>
       <link>https://www.footballmanager.com/news/fm26-international-management-update-now-live</link>
       <guid isPermaLink="true">https://www.footballmanager.com/news/fm26-international-management-update-now-live</guid>
-      <pubDate>Tue, 22 Dec 2026 15:35:11 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 21:15:47 +0000</pubDate>
       <category>Football Manager 26</category>
       <description></description>
     </item>
@@ -100,7 +116,7 @@
       <guid isPermaLink="true">https://store.steampowered.com/news/app/1604030/view/777597495540712776</guid>
       <pubDate>Mon, 21 Dec 2026 09:46:42 +0000</pubDate>
       <category>V Rising</category>
-      <description>&lt;p class="bb_paragraph"&gt;&lt;img src="https://clan.akamai.steamstatic.com/images/40467553/d13687b80461f0fb0701b0c3583ae9242e6980bf.png" /&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;Hello Vampires!&lt;/p&gt;&lt;p class="bb_paragraph"&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;A couple of bug fixes for the holidays! These changes are only being patched to game servers, and players shouldn’t expect any kind of interruption. The patch will be applied on Official Servers during the daily morning restarts, and will need to be updated by any pr</description>
+      <description>&lt;p class="bb_paragraph"&gt;&lt;img src="https://clan.fastly.steamstatic.com/images/40467553/d13687b80461f0fb0701b0c3583ae9242e6980bf.png" /&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;Hello Vampires!&lt;/p&gt;&lt;p class="bb_paragraph"&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;A couple of bug fixes for the holidays! These changes are only being patched to game servers, and players shouldn’t expect any kind of interruption. The patch will be applied on Official Servers during the daily morning restarts, and will need to be updated by any pr</description>
     </item>
   </channel>
 </rss>
