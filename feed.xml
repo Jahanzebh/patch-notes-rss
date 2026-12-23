@@ -4,7 +4,7 @@
     <title>Jay Respawns — Patch Notes (Official Sources Only)</title>
     <link>https://jayrespawns.com</link>
     <description>Official patch notes from developer and publisher sources. No press outlets. Updated daily.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 15:31:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:05:23 +0000</lastBuildDate>
     <atom:link href="https://jahanzebh.github.io/patch-notes-rss/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Season’s Greetings for 2026 and Beyond!</title>
@@ -37,6 +37,22 @@
       <pubDate>Mon, 21 Dec 2026 06:05:45 +0000</pubDate>
       <category>Palworld</category>
       <description>&lt;p class="bb_paragraph"&gt;Palworld version v1.1.1 has been released!&lt;/p&gt;&lt;p class="bb_paragraph"&gt;＝＝＝&lt;/p&gt;&lt;p class="bb_paragraph"&gt;▼Bug Fixes&lt;/p&gt;&lt;p class="bb_paragraph"&gt;・Fixed an issue where ceilings, floors, and walls were missing in some dungeons on Sakurajima.&lt;/p&gt;&lt;p class="bb_paragraph"&gt;・Fixed an issue where players could not place Fake Gold Bars, Schematics, or various Sphere Models on tables while standing on the ground.&lt;/p&gt;&lt;p class="bb_paragraph"&gt;・Fixed an issue where the Ancient Workbench, Anci</description>
+    </item>
+    <item>
+      <title>Team Fortress 2 Update Released</title>
+      <link>https://store.steampowered.com/news/app/440/view/662755701940029621</link>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/440/view/662755701940029621</guid>
+      <pubDate>Wed, 23 Dec 2026 20:22:22 +0000</pubDate>
+      <category>Team Fortress 2</category>
+      <description>An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:&lt;br /&gt;&lt;ul class="bb_ul"&gt;&lt;li&gt;Fixed some map scripts not being able to read certain player information&lt;br /&gt;&lt;/li&gt;&lt;li&gt;Updated item_type_name and pickup/drop sounds for many items (community fix from Chickenman)&lt;br /&gt;&lt;/li&gt;&lt;li&gt;Updated Boreal Maelstrom Unusual effect to fix an issue with the materials&lt;br /&gt;&lt;/li&gt;&lt;li&gt;Updated the Company Gift Unusual effect </description>
+    </item>
+    <item>
+      <title>Happy Holidays 2026!</title>
+      <link>https://store.steampowered.com/news/app/227300/view/767464395378786420</link>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/227300/view/767464395378786420</guid>
+      <pubDate>Wed, 23 Dec 2026 16:00:44 +0000</pubDate>
+      <category>Euro Truck Simulator 2</category>
+      <description>&lt;p class="bb_paragraph"&gt;Dear #BestCommunityEver,&lt;br /&gt;&lt;br /&gt;It feels like this year has flown by, and we're already approaching the end of it. Now it's time to slow down and enjoy the holiday season. We'd like to wish everyone celebrating, wherever you are and however you choose to spend this time, a wonderful holiday season and all the best for the New Year!&lt;/p&gt;&lt;p class="bb_paragraph"&gt;&lt;img src="https://clan.fastly.steamstatic.com/images/4036972/42eeb11bf7c5552b14604eb5e2b0777db1d5e036.jpg" /&gt;&lt;/</description>
     </item>
     <item>
       <title>40 New User-Created Camouflages in the Spectre 35 Trophy!</title>
@@ -90,7 +106,7 @@
       <title>News ArticleAugust 28, 2026Football Ultimate Team™ 26 - Pre-Season</title>
       <link>https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-pre-season</link>
       <guid isPermaLink="true">https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-pre-season</guid>
-      <pubDate>Wed, 23 Dec 2026 15:31:40 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 21:05:23 +0000</pubDate>
       <category>EA SPORTS FC 26</category>
       <description></description>
     </item>
@@ -98,7 +114,7 @@
       <title>News ArticleAugust 13, 2026Football Ultimate Team™ 26 - World Tour Season 10: Pre-Season</title>
       <link>https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-season-10</link>
       <guid isPermaLink="true">https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-season-10</guid>
-      <pubDate>Wed, 23 Dec 2026 15:31:40 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 21:05:23 +0000</pubDate>
       <category>EA SPORTS FC 26</category>
       <description></description>
     </item>
@@ -106,7 +122,7 @@
       <title>Flying High: Football Manager and Brighton extend partnership for the new season</title>
       <link>https://www.footballmanager.com/news/flying-high-football-manager-and-brighton-extend-partnership-new-season</link>
       <guid isPermaLink="true">https://www.footballmanager.com/news/flying-high-football-manager-and-brighton-extend-partnership-new-season</guid>
-      <pubDate>Wed, 23 Dec 2026 15:31:40 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 21:05:23 +0000</pubDate>
       <category>Football Manager 26</category>
       <description></description>
     </item>
@@ -114,7 +130,7 @@
       <title>FM26 International Management Update Now Live</title>
       <link>https://www.footballmanager.com/news/fm26-international-management-update-now-live</link>
       <guid isPermaLink="true">https://www.footballmanager.com/news/fm26-international-management-update-now-live</guid>
-      <pubDate>Wed, 23 Dec 2026 15:31:40 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 21:05:23 +0000</pubDate>
       <category>Football Manager 26</category>
       <description></description>
     </item>
