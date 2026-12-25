@@ -4,7 +4,7 @@
     <title>Jay Respawns — Patch Notes (Official Sources Only)</title>
     <link>https://jayrespawns.com</link>
     <description>Official patch notes from developer and publisher sources. No press outlets. Updated daily.</description>
-    <lastBuildDate>Fri, 25 Dec 2026 04:46:20 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 15:29:42 +0000</lastBuildDate>
     <atom:link href="https://jahanzebh.github.io/patch-notes-rss/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Happy Holidays! Get a Free Conquerors of Wraeclast Mystery Box</title>
@@ -47,12 +47,12 @@
       <description>&lt;p class="bb_paragraph"&gt;Welcome to the last two weeks of 2026, Helldivers! Over this year’s three Major Updates, we’ve taken the fight to the Automaton homeworld of Cyberstan, traversed the Illuminate Gateway to face the horrors of the Void, and are currently making the bots pay for invading the planets of Managed Democracy with their malevolent armada. Towards that end, Super Earth High Command has issued the Incandescent Wrath campaign and provisionally authorized rollout of the Buzzard bomber</description>
     </item>
     <item>
-      <title>(In-game) 12.24 (Thu) Event Info</title>
-      <link>https://store.steampowered.com/news/app/2074920/view/234913738898015912</link>
-      <guid isPermaLink="true">https://store.steampowered.com/news/app/2074920/view/234913738898015912</guid>
-      <pubDate>Tue, 22 Dec 2026 07:00:01 +0000</pubDate>
-      <category>The First Descendant</category>
-      <description>&lt;div class="bb_table"&gt;&lt;div class="bb_table_tr"&gt;&lt;div class="bb_table_td"&gt;&lt;p class="bb_paragraph"&gt;&lt;b&gt;Event Name&lt;/b&gt;&lt;/p&gt;&lt;/div&gt;&lt;div class="bb_table_td"&gt;&lt;p class="bb_paragraph"&gt;&lt;b&gt;Event Period&lt;/b&gt;&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class="bb_table_tr"&gt;&lt;div class="bb_table_td"&gt;&lt;p class="bb_paragraph"&gt;Holiday Dice Run&lt;/p&gt;&lt;/div&gt;&lt;div class="bb_table_td"&gt;&lt;p class="bb_paragraph"&gt;12.23.2026 (Wed) 23:00 - 01.06.2027 (Wed) 22:59 PST&lt;/p&gt;&lt;/div&gt;&lt;/div&gt;&lt;div class="bb_table_tr"&gt;&lt;div class="bb_table_td"&gt;&lt;p class="bb_paragraph"&gt;Yea</description>
+      <title>Update 2.63.0.47</title>
+      <link>https://store.steampowered.com/news/app/236390/view/767464395378788949</link>
+      <guid isPermaLink="true">https://store.steampowered.com/news/app/236390/view/767464395378788949</guid>
+      <pubDate>Fri, 25 Dec 2026 12:55:36 +0000</pubDate>
+      <category>War Thunder</category>
+      <description>&lt;p class="bb_paragraph"&gt;&lt;img src="https://clan.fastly.steamstatic.com/images/4649813/a289ff88ba7c7167c0fc15bca123edd708117c48.png" /&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;&lt;/p&gt;&lt;div class="bb_h3"&gt;&lt;b&gt;Aircraft&lt;/b&gt;&lt;/div&gt;&lt;ul class="bb_ul"&gt;&lt;li&gt;&lt;p class="bb_paragraph"&gt;&lt;b&gt;F-35 (all variants)&lt;/b&gt; — insufficient yaw stability has been corrected, it used to lead to flow separation and stalls in sharp maneuvers.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p class="bb_paragraph"&gt;&lt;b&gt;☢F-16CM&lt;/b&gt; — a bug that caused the countermeasure loadout to have o</description>
     </item>
     <item>
       <title>Warframe Over the Holidays</title>
@@ -127,18 +127,10 @@
       <description>&lt;p class="bb_paragraph"&gt;Happiness isn't found under a tree; it's found hanging on a hook near a mime in a Santa costume. Celebrate the season of giving with a special holiday gift from your dear friend Art the Clown. &lt;br /&gt;&lt;br /&gt;&lt;img src="https://clan.fastly.steamstatic.com/images/11814497/2baf98e487d9532db63bb76ef28e3fcbbefd02a4.jpg" /&gt;&lt;b&gt;Season's Bleedings&lt;/b&gt; &lt;/p&gt;&lt;p class="bb_paragraph"&gt;Wrap up the year with a feast for the ages. The Blood Feast is back to help you paint The Fog red with 3x t</description>
     </item>
     <item>
-      <title>Update 2.63.0.32</title>
-      <link>https://store.steampowered.com/news/app/236390/view/767464395378788047</link>
-      <guid isPermaLink="true">https://store.steampowered.com/news/app/236390/view/767464395378788047</guid>
-      <pubDate>Tue, 22 Dec 2026 14:57:32 +0000</pubDate>
-      <category>War Thunder</category>
-      <description>&lt;p class="bb_paragraph"&gt;&lt;img src="https://clan.fastly.steamstatic.com/images/4649813/2f31f31399a967406efadc37693d299c833e5183.jpg" /&gt;&lt;/p&gt;&lt;p class="bb_paragraph"&gt;&lt;/p&gt;&lt;div class="bb_h3"&gt;&lt;b&gt;Aircraft&lt;/b&gt;&lt;/div&gt;&lt;ul class="bb_ul"&gt;&lt;li&gt;&lt;p class="bb_paragraph"&gt;When spawning in or switching to a plane or helicopter, the camera now uses the first view in the corresponding list of camera views available for cycling, instead of the default view for the game mode.&lt;/p&gt;&lt;/li&gt;&lt;li&gt;&lt;p class="bb_paragraph"&gt;&lt;b&gt;AGM-154</description>
-    </item>
-    <item>
       <title>News ArticleAugust 28, 2026Football Ultimate Team™ 26 - Pre-Season</title>
       <link>https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-pre-season</link>
       <guid isPermaLink="true">https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-pre-season</guid>
-      <pubDate>Fri, 25 Dec 2026 04:46:20 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 15:29:42 +0000</pubDate>
       <category>EA SPORTS FC 26</category>
       <description></description>
     </item>
@@ -146,7 +138,7 @@
       <title>News ArticleAugust 13, 2026Football Ultimate Team™ 26 - World Tour Season 10: Pre-Season</title>
       <link>https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-season-10</link>
       <guid isPermaLink="true">https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-season-10</guid>
-      <pubDate>Fri, 25 Dec 2026 04:46:20 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 15:29:42 +0000</pubDate>
       <category>EA SPORTS FC 26</category>
       <description></description>
     </item>
@@ -154,7 +146,7 @@
       <title>Flying High: Football Manager and Brighton extend partnership for the new season</title>
       <link>https://www.footballmanager.com/news/flying-high-football-manager-and-brighton-extend-partnership-new-season</link>
       <guid isPermaLink="true">https://www.footballmanager.com/news/flying-high-football-manager-and-brighton-extend-partnership-new-season</guid>
-      <pubDate>Fri, 25 Dec 2026 04:46:20 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 15:29:42 +0000</pubDate>
       <category>Football Manager 26</category>
       <description></description>
     </item>
@@ -162,7 +154,7 @@
       <title>FM26 International Management Update Now Live</title>
       <link>https://www.footballmanager.com/news/fm26-international-management-update-now-live</link>
       <guid isPermaLink="true">https://www.footballmanager.com/news/fm26-international-management-update-now-live</guid>
-      <pubDate>Fri, 25 Dec 2026 04:46:20 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 15:29:42 +0000</pubDate>
       <category>Football Manager 26</category>
       <description></description>
     </item>
