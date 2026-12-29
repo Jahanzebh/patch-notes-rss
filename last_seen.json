@@ -1,29 +1,34 @@
 {
   "seen": {
+    "086c05a8ae46": {
+      "url": "https://store.steampowered.com/news/app/236390/view/767464395378789467",
+      "slug": "war-thunder",
+      "ts": "2026-12-29T16:14:41.418787+00:00"
+    },
     "3f1c7aab9ff4": {
       "url": "https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-pre-season",
       "slug": "ea-sports-fc-26",
-      "ts": "2026-12-29T06:00:31.797193+00:00"
+      "ts": "2026-12-29T16:14:41.418810+00:00"
     },
     "95cc965af55e": {
       "url": "https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-season-10",
       "slug": "ea-sports-fc-26",
-      "ts": "2026-12-29T06:00:31.797210+00:00"
+      "ts": "2026-12-29T16:14:41.418814+00:00"
     },
     "6c57154b53d1": {
       "url": "https://www.footballmanager.com/news/flying-high-football-manager-and-brighton-extend-partnership-new-season",
       "slug": "football-manager-26",
-      "ts": "2026-12-29T06:00:31.797214+00:00"
+      "ts": "2026-12-29T16:14:41.418816+00:00"
     },
     "35067046de1a": {
       "url": "https://www.footballmanager.com/news/fm26-international-management-update-now-live",
       "slug": "football-manager-26",
-      "ts": "2026-12-29T06:00:31.797219+00:00"
+      "ts": "2026-12-29T16:14:41.418819+00:00"
     },
     "a00eb1774a17": {
       "url": "https://store.steampowered.com/news/app/2909580/view/374525325788321320",
       "slug": "viractal",
-      "ts": "2026-12-29T06:00:31.797223+00:00"
+      "ts": "2026-12-29T16:14:41.418821+00:00"
     }
   }
 }
