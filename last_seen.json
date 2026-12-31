@@ -1,44 +1,54 @@
 {
   "seen": {
+    "08a5d5489ba8": {
+      "url": "https://store.steampowered.com/news/app/2074920/view/234913738898017618",
+      "slug": "the-first-descendant",
+      "ts": "2026-12-31T05:08:04.653025+00:00"
+    },
     "f95b5a35f4fc": {
       "url": "https://store.steampowered.com/news/app/2074920/view/234913738898017581",
       "slug": "the-first-descendant",
-      "ts": "2026-12-30T21:48:57.701380+00:00"
+      "ts": "2026-12-31T05:08:04.653048+00:00"
     },
     "193fcf0be40f": {
       "url": "https://store.steampowered.com/news/app/227300/view/767464395378788376",
       "slug": "euro-truck-simulator-2",
-      "ts": "2026-12-30T21:48:57.701403+00:00"
+      "ts": "2026-12-31T05:08:04.653051+00:00"
     },
     "086c05a8ae46": {
       "url": "https://store.steampowered.com/news/app/236390/view/767464395378789467",
       "slug": "war-thunder",
-      "ts": "2026-12-30T21:48:57.701407+00:00"
+      "ts": "2026-12-31T05:08:04.653054+00:00"
+    },
+    "2ceef4d78535": {
+      "url": "https://store.steampowered.com/news/app/1973530/view/370021728263343191",
+      "slug": "limbus-company",
+      "ts": "2026-12-31T05:08:04.653067+00:00"
     },
     "3f1c7aab9ff4": {
       "url": "https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-pre-season",
       "slug": "ea-sports-fc-26",
-      "ts": "2026-12-30T21:48:57.701409+00:00"
+      "ts": "2026-12-31T05:08:04.653071+00:00"
     },
     "95cc965af55e": {
       "url": "https://www.ea.com/games/ea-sports-fc/fc-26/news/fc-26-season-10",
       "slug": "ea-sports-fc-26",
-      "ts": "2026-12-30T21:48:57.701413+00:00"
+      "ts": "2026-12-31T05:08:04.653073+00:00"
     },
     "6c57154b53d1": {
       "url": "https://www.footballmanager.com/news/flying-high-football-manager-and-brighton-extend-partnership-new-season",
       "slug": "football-manager-26",
-      "ts": "2026-12-30T21:48:57.701416+00:00"
+      "ts": "2026-12-31T05:08:04.653075+00:00"
     },
     "35067046de1a": {
       "url": "https://www.footballmanager.com/news/fm26-international-management-update-now-live",
       "slug": "football-manager-26",
-      "ts": "2026-12-30T21:48:57.701419+00:00"
+      "ts": "2026-12-31T05:08:04.653078+00:00"
     },
     "a00eb1774a17": {
       "url": "https://store.steampowered.com/news/app/2909580/view/374525325788321320",
       "slug": "viractal",
-      "ts": "2026-12-30T21:48:57.701422+00:00"
+      "ts": "2026-12-31T05:08:04.653081+00:00"
     }
   }
 }
